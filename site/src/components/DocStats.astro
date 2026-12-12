@@ -11,6 +11,9 @@ const maxQ = Math.max(...stats.questions.map((q) => q.before?.tokens.o200k ?? q.
 const pct = (x: number) => `${Math.max(1, Math.round((x / maxQ) * 100))}%`;
 const tokenizerNames: Record<string, string> = { o200k: 'OpenAI o200k', llama3: 'Llama 3', gemma3: 'Gemma 3', claude: 'Claude (legacy)' };
 const maxTok = Math.max(...Object.values(now.tokens));
+const ss = stats.session;
+const guidesMd = stats.compiled.find((c) => c.file.endsWith('/guides.md'));
+const compact = new Intl.NumberFormat('en', { notation: 'compact', maximumFractionDigits: 1 });
 ---
 
 <div class="dx-stats">
@@ -55,4 +58,13 @@ const maxTok = Math.max(...Object.values(now.tokens));
     ))
   }
 </div>
+<h3 class="dx-section-title">For technical readers: read and write costs</h3>
+<div class="dx-stats">
+  <div class="dx-stat"><div class="value">{n(stats.distribution.o200k.now.median)}</div><div class="label">o200k tokens to read the median shard; {n(guidesMd?.tokens.o200k ?? 0)} to read every guide compiled into one file</div></div>
+  <div class="dx-stat"><div class="value">{n(stats.edit.o200k.now)}</div><div class="label">output tokens, at most, to rewrite the median shard whole, against {n(stats.edit.o200k.before)} for the median old file</div></div>
+  <div class="dx-stat"><div class="value">${ss.costUsd.toFixed(2)}</div><div class="label">for the whole session that wrote this edition: {compact.format(ss.outputTokens)} output tokens, {compact.format(ss.inputAll)} input tokens, {(ss.cacheReadShare * 100).toFixed(1)}% of them from the prompt cache</div></div>
+  <div class="dx-stat"><div class="value">${(ss.costUsd / ss.shards).toFixed(2)}</div><div class="label">per shard, across {n(ss.shards)} shards</div></div>
+</div>
+<p><a href={`${base}/work-log/token-costs/`}>Token costs in detail</a> gives every figure in four tokenizers, the cost of each of this edition's commits, and the tokenizer versions and checksums to reproduce them.</p>
+
 <p>The reference pages cover {r.settings} settings, {r.key_actions} keyboard and {r.pad_actions} controller actions, and {r.lua_members} Lua API members. <a href={`${base}/work-log/doc-stats/`}>Doc stats</a> has every figure.</p>

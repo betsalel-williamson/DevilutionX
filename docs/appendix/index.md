@@ -7,6 +7,7 @@ This edition of the DevilutionX documentation is built from the docs that the [D
 - [Errata](errata.md) lists every mistake found in the old docs, with the check behind it.
 - [Code findings](code-findings.md) lists problems in the code that the review found, which aren't documentation errors.
 - [Doc stats](doc-stats.md) compares the old docs with the new ones, in files, words and tokens.
+- [Token costs in detail](token-costs.md) gives what the docs cost a model to read and to write, in four tokenizers, what the session that wrote them cost, and how to reproduce the figures.
 
 ## The record files
 

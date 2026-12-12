@@ -13,8 +13,8 @@ How the docs compare with the docs at upstream commit [`080011e`](https://github
 | Contributor guide | building.md, debug.md, BACKGROUND.md and the other contributor notes | 8 | 56 | 4,465 | 14,122 | 9,651 | 26,636 | 29,677 |
 | Modder guide | none | 0 | 21 | 0 | 7,240 | 0 | 11,506 | 12,626 |
 | Glossary | none | 0 | 15 | 0 | 1,009 | 0 | 1,786 | 1,964 |
-| Work log | none | 0 | 4 | 0 | 1,530 | 0 | 3,540 | 3,896 |
-| **Total** |  | 22 | 163 | 9,659 | 39,137 | 21,286 | 68,426 | 75,580 |
+| Work log | none | 0 | 5 | 0 | 3,028 | 0 | 6,256 | 6,665 |
+| **Total** |  | 22 | 164 | 9,659 | 40,635 | 21,286 | 71,142 | 78,349 |
 
 Of the new pages, 23 (14,709 o200k tokens) are generated from the code, so they can't drift from it.
 
@@ -30,7 +30,7 @@ The old docs kept each subject in one long file, so a reader or an agent loaded 
 | Which Lua functions can a mod call on the player? | not documented | 551 (`docs/modding/lua-api/player.md`) |
 | How do I run the tests? | not documented | 794 (`docs/developer/testing.md`) |
 
-The median page is 327 tokens now, against 506 before; the largest is 2,196, against 6,531.
+The median page is 328 tokens now, against 506 before; the largest is 2,671, against 6,531.
 
 ## Reference coverage
 
