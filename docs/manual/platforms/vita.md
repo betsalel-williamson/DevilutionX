@@ -1,5 +1,7 @@
 # devilutionX PS Vita port
 
+> **Ready to archive after review.** This page has moved to [playstation-vita.md](../../client/platforms/playstation-vita.md) in the [Merlon Docs](https://github.com/Merlon-Docs/merlon) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
+
 ## How To Play:
  - Install VPK
  - Copy diabdat.mpq from your CD or GoG installation (or [extract it from the GoG installer](https://github.com/diasurgical/devilutionX/wiki/Extracting-the-.MPQs-from-the-GoG-installer)) to the `ux0:/data/diasurgical/devilution/`.

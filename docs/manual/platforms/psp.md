@@ -1,5 +1,7 @@
 # DevilutionX (Diablo 1) for PlayStation Portable
 
+> **Ready to archive after review.** This page has moved to [playstation-portable.md](../../client/platforms/playstation-portable.md) in the [Merlon Docs](https://github.com/Merlon-Docs/merlon) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
+
 ## Installation
 
 1. Download and unzip [devilutionx-psp.zip](https://github.com/diasurgical/devilutionX/releases/latest/download/devilutionx-psp.zip).

@@ -1,5 +1,7 @@
 # Profiling on Linux
 
+> **Ready to archive after review.** This page has moved to [profiling-linux.md](developer/tools/profiling-linux.md) in the [Merlon Docs](https://github.com/Merlon-Docs/merlon) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
+
 If you're trying to make DevilutionX run faster or use less memory, profiling can be very helpful.
 
 ## gperftools

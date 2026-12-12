@@ -1,5 +1,7 @@
 # DevilutionX (Diablo 1) for RetroFW (RG300/RS-97/RS-07/LDK)
 
+> **Ready to archive after review.** This page has moved to [retrofw.md](../../client/platforms/retrofw.md) in the [Merlon Docs](https://github.com/Merlon-Docs/merlon) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
+
 Demo video:
 
 <a href="https://www.youtube.com/watch?v=fxpdc1iZK94" target="_blank"><img src="https://user-images.githubusercontent.com/216339/66889273-ae234700-efd9-11e9-8746-489f4eece210.jpg" height="300"></a>

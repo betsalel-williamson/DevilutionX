@@ -1,5 +1,7 @@
 # Building from Source
 
+> **Ready to archive after review.** This page has moved to [index.md](developer/building/index.md) in the [Merlon Docs](https://github.com/Merlon-Docs/merlon) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
+
 DevilutionX provides a source package with the release (`devilutionx-src.tar.xz`) that contains
 all the dependencies that must be vendored, the version information, and `devilutionx.mpq`.
 This is the version most appropriate for packaging DevilutionX for Linux distributions.
