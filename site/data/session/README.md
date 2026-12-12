@@ -6,9 +6,10 @@
 | --- | --- | --- |
 | `fetchedAt` | `updated_at` | When the response was taken |
 | `sessionCreatedAt` | `created_at` | When the session started |
-| `elapsedMinutes` | the two above | Wall-clock minutes between them |
+| `inputTokens`, `outputTokens`, `cacheReadTokens`, `cacheWriteTokens` | `external_metadata.usage` | The session's token counts |
+| `costUsd` | `external_metadata.usage.cost_usd` | The session's cost in US dollars, rounded to cents |
 | `usageReported` | `external_metadata.usage` | Whether the response carried token counts |
 
-For this session the response carried no token counts, so the front page shows none, rather than an estimate. It doesn't show the elapsed time either: the session was continued from earlier work, so the time since `created_at` undercounts it. When a later response does carry them, add `inputTokens`, `outputTokens`, `cacheReadTokens` and `cacheWriteTokens` from `external_metadata.usage`, and set `usageReported` to `true`.
+The first response, taken mid-session, carried no `usage` block, so the counts were added from a later one. The counts cover this session only; earlier sessions that worked on the same edition aren't included.
 
 The agent refreshes the file as the last content commit of each pull request.

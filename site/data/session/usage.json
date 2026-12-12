@@ -1,6 +1,10 @@
 {
-  "fetchedAt": "2026-12-12T22:18:58Z",
+  "fetchedAt": "2026-12-12T22:28:11Z",
   "sessionCreatedAt": "2026-12-12T21:40:25Z",
-  "elapsedMinutes": 39,
-  "usageReported": false
+  "usageReported": true,
+  "inputTokens": 3102,
+  "outputTokens": 202052,
+  "cacheReadTokens": 71731738,
+  "cacheWriteTokens": 634979,
+  "costUsd": 23.48
 }
