@@ -5,16 +5,14 @@ name: Docs site
 # GitHub Actions, and allow the docs branch under Settings > Environments > github-pages.
 
 on:
+  # Publishing runs only when the site's content or tooling changes.
   push:
     branches: [master, claude/project-thread-0ecfhv]
     paths:
       - 'docs/**'
       - 'site/**'
-      - 'Source/options.*'
-      - 'Source/diablo.cpp'
-      - 'Source/lua/**'
-      - 'assets/lua/**'
       - '.github/workflows/docs-site.yml'
+  # A pull request also runs when the code behind the generated pages changes, to catch stale pages.
   pull_request:
     types: [opened, synchronize]
     paths:
@@ -31,11 +29,13 @@ permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.workflow }}-${{ github.head_ref || github.ref_name }}
   cancel-in-progress: true
 
 jobs:
   build:
+    # The working branch's push run already checks and publishes it, so its pull request run is skipped.
+    if: github.event_name != 'pull_request' || github.head_ref != 'claude/project-thread-0ecfhv'
     runs-on: ubuntu-24.04
     defaults:
       run:
