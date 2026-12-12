@@ -1,0 +1,74 @@
+---
+title: DevilutionX documentation
+description: An unofficial, community-edited guide to DevilutionX, the open-source port of Diablo and Hellfire.
+template: splash
+hero:
+  tagline: The open-source port of Diablo and Hellfire, documented for players, modders and contributors. An unofficial edition, rewritten and checked against the code with Merlon Docs.
+  actions:
+    - text: Player guide
+      link: /DevilutionX/players/
+      icon: right-arrow
+    - text: What it does
+      link: /DevilutionX/features/
+      variant: secondary
+    - text: Contribute
+      link: /DevilutionX/contributors/
+      variant: secondary
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import DocStats from '../../components/DocStats.astro';
+import WorkLog from '../../components/WorkLog.astro';
+
+## Start here
+
+<CardGrid>
+  <LinkCard title="Install and play" description="Get the game data, install DevilutionX on your system, and set it up." href="/DevilutionX/players/install/" />
+  <LinkCard title="Every setting" description="Each key in diablo.ini, its default and its values, generated from the code." href="/DevilutionX/players/settings/" />
+  <LinkCard title="Make a mod" description="Your first mod, the data tables, the manifest and the Lua API." href="/DevilutionX/players/modding/" />
+  <LinkCard title="Build from source" description="Build for desktops, phones, consoles and handhelds." href="/DevilutionX/contributors/building/" />
+  <LinkCard title="How the code works" description="The game loop, assets, settings, Lua and mods, networking and saves." href="/DevilutionX/contributors/architecture/" />
+  <LinkCard title="Glossary" description="MPQ, Hellfire, tick, DRLG and the other words the guides use." href="/DevilutionX/glossary/" />
+</CardGrid>
+
+<hr class="dx-rule" />
+
+## Why Merlon Docs
+
+[Merlon Docs](https://github.com/Merlon-Docs/merlon) keeps documentation as small Markdown shards, one subject each, in the repository next to the code. The old DevilutionX docs were a few long files; this edition splits them into pages that each answer one question, adds what was never written down, and checks the result in CI.
+
+- **Small pages, small context.** A person or an AI agent loads the one page that answers the question, not a whole manual.
+- **Reference that can't drift.** The settings, key bindings and Lua API pages are generated from the C++ source, and CI fails when they are out of date.
+- **Checked structure.** `merlon check` compiles every guide and fails on a broken link or an orphaned page.
+- **A public record.** Every mistake found in the old docs is logged with the file and line that proves it.
+
+<DocStats />
+
+<hr class="dx-rule" />
+
+## The work log
+
+<WorkLog />
+
+<hr class="dx-rule" />
+
+## Credits
+
+<CardGrid>
+  <Card title="DevilutionX" icon="github">
+    The game, its code and its original docs are the work of [Diasurgical](https://github.com/diasurgical) and [everyone who has contributed to DevilutionX](https://github.com/diasurgical/devilutionX/graphs/contributors).
+  </Card>
+  <Card title="Devilution" icon="seti:c">
+    DevilutionX builds on [Devilution](https://github.com/diasurgical/devilution#credits), the reverse-engineered source of the original game, started by GalaXyHaXz.
+  </Card>
+  <Card title="Art and voices" icon="star">
+    [Nikolay Popov](https://www.instagram.com/nikolaypopovz/) for DevilutionX's UI and graphics, and [WiAParker](https://wiaparker.pl/projekty/diablo-hellfire/) for the Polish voice pack.
+  </Card>
+  <Card title="This edition" icon="pencil">
+    Rewritten and edited by [betsalel-williamson](https://github.com/betsalel-williamson) with [Merlon Docs](https://github.com/Merlon-Docs/merlon) and an AI agent. It is an unofficial edition, not the Diasurgical project's own site.
+  </Card>
+</CardGrid>
+
+The [credits page](/DevilutionX/credits/) lists the fonts, tools and licenses.
+
+<p class="dx-notice">Diablo® - Copyright © 1996 Blizzard Entertainment, Inc. All rights reserved. Diablo and Blizzard Entertainment are trademarks or registered trademarks of Blizzard Entertainment, Inc. in the U.S. and/or other countries. Hellfire was developed by Synergistic Software. DevilutionX, its maintainers and this site are in no way associated with or endorsed by Blizzard Entertainment. DevilutionX ships no game data: you need your own copy of the game, or the free shareware data.</p>

@@ -1,0 +1,58 @@
+---
+// The Merlon Docs figures on the home page, from site/data/doc-stats.json (scripts/doc-sizes.py).
+import stats from '../../data/doc-stats.json';
+
+const n = (x: number) => x.toLocaleString('en-US');
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const { before, now } = stats.total;
+const s = stats.shards;
+const r = stats.reference;
+const maxQ = Math.max(...stats.questions.map((q) => q.before?.tokens.o200k ?? q.now.tokens.o200k));
+const pct = (x: number) => `${Math.max(1, Math.round((x / maxQ) * 100))}%`;
+const tokenizerNames: Record<string, string> = { o200k: 'OpenAI o200k', llama3: 'Llama 3', gemma3: 'Gemma 3', claude: 'Claude (legacy)' };
+const maxTok = Math.max(...Object.values(now.tokens));
+---
+
+<div class="dx-stats">
+  <div class="dx-stat"><div class="value">{n(before.files)} → {n(now.files)}</div><div class="label">Markdown files, old docs to shards</div></div>
+  <div class="dx-stat"><div class="value">{n(s.median_tokens)}</div><div class="label">tokens in the median page, against {n(s.old_median_tokens)} before</div></div>
+  <div class="dx-stat"><div class="value">{n(s.max_tokens)}</div><div class="label">tokens in the largest page, against {n(s.old_max_tokens)} before</div></div>
+  <div class="dx-stat"><div class="value">{n(stats.generated.files)}</div><div class="label">reference pages generated from the code, checked in CI</div></div>
+</div>
+
+<h3 class="dx-section-title">What one question costs to load</h3>
+<p>o200k tokens an agent or a reader has to load to answer each question. Red is the old file that held the answer; gold is the one shard that holds it now.</p>
+{
+  stats.questions.map((q) => (
+    <div>
+      <p style="margin:0.6rem 0 0.2rem"><strong>{q.question}</strong></p>
+      <div class="dx-bars">
+        <div class="dx-bar">
+          <span>Before</span>
+          <span class="track">{q.before && <span class="fill" style={`display:block;width:${pct(q.before.tokens.o200k)}`} />}</span>
+          <span class="num">{q.before ? n(q.before.tokens.o200k) : 'undocumented'}</span>
+        </div>
+        <div class="dx-bar">
+          <span>Now</span>
+          <span class="track"><span class="fill after" style={`display:block;width:${pct(q.now.tokens.o200k)}`} /></span>
+          <span class="num">{n(q.now.tokens.o200k)}</span>
+        </div>
+      </div>
+    </div>
+  ))
+}
+
+<h3 class="dx-section-title">The whole set, by tokenizer</h3>
+<p>All {n(now.files)} pages together, in each model family's tokens. The set is larger than before ({n(before.words)} words then, {n(now.words)} now) because it documents what the old docs left out, but no one has to load all of it at once.</p>
+<div class="dx-bars">
+  {
+    Object.entries(now.tokens).map(([k, v]) => (
+      <div class="dx-bar">
+        <span>{tokenizerNames[k] ?? k}</span>
+        <span class="track"><span class="fill after" style={`display:block;width:${Math.round(((v as number) / maxTok) * 100)}%`} /></span>
+        <span class="num">{n(v as number)}</span>
+      </div>
+    ))
+  }
+</div>
+<p>The reference pages cover {r.settings} settings, {r.key_actions} keyboard and {r.pad_actions} controller actions, and {r.lua_members} Lua API members. <a href={`${base}/work-log/doc-stats/`}>Doc stats</a> has every figure.</p>
