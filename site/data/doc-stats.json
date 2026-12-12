@@ -1,0 +1,271 @@
+{
+  "before_commit": "080011e4c8ae82d07c943fa92561e26d920cae28",
+  "tokenizers": {
+    "o200k": "OpenAI o200k_base (tiktoken)",
+    "llama3": "Meta Llama 3",
+    "gemma3": "Google Gemma 3",
+    "claude": "Anthropic Claude (legacy open tokenizer, Xenova/claude-tokenizer)"
+  },
+  "groups": [
+    {
+      "name": "Features",
+      "from": "README.md",
+      "before": {
+        "files": 1,
+        "words": 530,
+        "tokens": {
+          "o200k": 2257,
+          "llama3": 2262,
+          "gemma3": 2651,
+          "claude": 2725
+        }
+      },
+      "now": {
+        "files": 12,
+        "words": 2684,
+        "tokens": {
+          "o200k": 4003,
+          "llama3": 4028,
+          "gemma3": 4217,
+          "claude": 4386
+        }
+      }
+    },
+    {
+      "name": "Player guide",
+      "from": "installing.md, manual/platforms/, privacy.md",
+      "before": {
+        "files": 13,
+        "words": 4664,
+        "tokens": {
+          "o200k": 9378,
+          "llama3": 9349,
+          "gemma3": 10562,
+          "claude": 10708
+        }
+      },
+      "now": {
+        "files": 70,
+        "words": 17825,
+        "tokens": {
+          "o200k": 29627,
+          "llama3": 29562,
+          "gemma3": 32044,
+          "claude": 32694
+        }
+      }
+    },
+    {
+      "name": "Contributor guide",
+      "from": "building.md, debug.md, BACKGROUND.md and the other contributor notes",
+      "before": {
+        "files": 8,
+        "words": 4465,
+        "tokens": {
+          "o200k": 9651,
+          "llama3": 9602,
+          "gemma3": 10637,
+          "claude": 10909
+        }
+      },
+      "now": {
+        "files": 47,
+        "words": 9907,
+        "tokens": {
+          "o200k": 19862,
+          "llama3": 19806,
+          "gemma3": 21697,
+          "claude": 22432
+        }
+      }
+    },
+    {
+      "name": "Glossary",
+      "from": "none",
+      "before": {
+        "files": 0,
+        "words": 0,
+        "tokens": {
+          "o200k": 0,
+          "llama3": 0,
+          "gemma3": 0,
+          "claude": 0
+        }
+      },
+      "now": {
+        "files": 15,
+        "words": 1006,
+        "tokens": {
+          "o200k": 1783,
+          "llama3": 1793,
+          "gemma3": 1912,
+          "claude": 1964
+        }
+      }
+    },
+    {
+      "name": "Work log",
+      "from": "none",
+      "before": {
+        "files": 0,
+        "words": 0,
+        "tokens": {
+          "o200k": 0,
+          "llama3": 0,
+          "gemma3": 0,
+          "claude": 0
+        }
+      },
+      "now": {
+        "files": 4,
+        "words": 1287,
+        "tokens": {
+          "o200k": 2842,
+          "llama3": 2824,
+          "gemma3": 3431,
+          "claude": 3133
+        }
+      }
+    }
+  ],
+  "total": {
+    "before": {
+      "files": 22,
+      "words": 9659,
+      "tokens": {
+        "o200k": 21286,
+        "llama3": 21213,
+        "gemma3": 23850,
+        "claude": 24342
+      }
+    },
+    "now": {
+      "files": 148,
+      "words": 32709,
+      "tokens": {
+        "o200k": 58117,
+        "llama3": 58013,
+        "gemma3": 63301,
+        "claude": 64609
+      }
+    }
+  },
+  "generated": {
+    "files": 23,
+    "words": 9670,
+    "tokens": {
+      "o200k": 14709,
+      "llama3": 14679,
+      "gemma3": 15712,
+      "claude": 15961
+    }
+  },
+  "shards": {
+    "count": 148,
+    "median_tokens": 303,
+    "max_tokens": 2196,
+    "old_median_tokens": 506,
+    "old_max_tokens": 6531
+  },
+  "questions": [
+    {
+      "question": "How do I build on Linux?",
+      "before": {
+        "file": "docs/building.md",
+        "words": 2895,
+        "tokens": {
+          "o200k": 6531,
+          "llama3": 6504,
+          "gemma3": 7172,
+          "claude": 7407
+        }
+      },
+      "now": {
+        "file": "docs/developer/building/linux.md",
+        "words": 160,
+        "tokens": {
+          "o200k": 387,
+          "llama3": 383,
+          "gemma3": 443,
+          "claude": 459
+        }
+      }
+    },
+    {
+      "question": "How do I install the game on a Nintendo Switch?",
+      "before": {
+        "file": "docs/installing.md",
+        "words": 1454,
+        "tokens": {
+          "o200k": 3362,
+          "llama3": 3341,
+          "gemma3": 3909,
+          "claude": 3893
+        }
+      },
+      "now": {
+        "file": "docs/client/install/nintendo-switch.md",
+        "words": 74,
+        "tokens": {
+          "o200k": 166,
+          "llama3": 165,
+          "gemma3": 185,
+          "claude": 198
+        }
+      }
+    },
+    {
+      "question": "What does each audio setting do?",
+      "before": null,
+      "now": {
+        "file": "docs/client/settings/audio.md",
+        "words": 410,
+        "tokens": {
+          "o200k": 626,
+          "llama3": 626,
+          "gemma3": 688,
+          "claude": 677
+        }
+      }
+    },
+    {
+      "question": "Which Lua functions can a mod call on the player?",
+      "before": null,
+      "now": {
+        "file": "docs/client/lua-api/player.md",
+        "words": 371,
+        "tokens": {
+          "o200k": 551,
+          "llama3": 550,
+          "gemma3": 603,
+          "claude": 603
+        }
+      }
+    },
+    {
+      "question": "How do I run the tests?",
+      "before": null,
+      "now": {
+        "file": "docs/developer/testing.md",
+        "words": 384,
+        "tokens": {
+          "o200k": 794,
+          "llama3": 794,
+          "gemma3": 874,
+          "claude": 908
+        }
+      }
+    }
+  ],
+  "reference": {
+    "settings": 82,
+    "key_actions": 64,
+    "pad_actions": 68,
+    "lua_members": 232,
+    "lua_undocumented": 8
+  },
+  "errata": {
+    "rows": 0,
+    "by_category": {}
+  }
+}
