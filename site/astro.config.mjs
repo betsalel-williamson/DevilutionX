@@ -33,7 +33,7 @@ export default defineConfig({
       sidebar: [{ label: 'Credits', link: '/credits/' }, ...guides],
       // Dark is the default look; a reader who picks Light or Auto keeps their choice.
       head: [{ tag: 'script', content: "try{if(!localStorage.getItem('starlight-theme'))localStorage.setItem('starlight-theme','dark')}catch(e){}" }],
-      components: { Footer: './src/components/Footer.astro' },
+      components: { Head: './src/components/Head.astro', Footer: './src/components/Footer.astro' },
       lastUpdated: false,
       pagination: true,
     }),
