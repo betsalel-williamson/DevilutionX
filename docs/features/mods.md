@@ -31,4 +31,4 @@ An archive can carry a `manifest.ini` that names the mod, describes it, lists th
 - **Saves.** A mod can give its saves their own file extension, so its heroes never mix with unmodded ones.
 - **Multiplayer.** Mods that change game logic go into multiplayer only as archives. A release build refuses to start a multiplayer game while loose files override Lua scripts, data tables or level data, which every folder mod does with its `init.lua`. All players in a game need the same mods.
 
-[Making mods](../client/modding/index.md) says how to write one, and [the Lua API](../client/lua-api/index.md) lists what scripts can call.
+[Making mods](../modding/index.md) says how to write one, and [the Lua API](../modding/lua-api/index.md) lists what scripts can call.

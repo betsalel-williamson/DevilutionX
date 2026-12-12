@@ -5,6 +5,7 @@
   "compileOrder": [
     "features",
     "client",
+    "modding",
     "developer",
     "appendix"
   ],
@@ -17,6 +18,7 @@
         "crossGuideLinks": {
           "ignoreGuides": [
             "client",
+            "modding",
             "developer",
             "appendix"
           ]
@@ -31,6 +33,22 @@
         "crossGuideLinks": {
           "ignoreGuides": [
             "features",
+            "modding",
+            "developer",
+            "appendix"
+          ]
+        }
+      }
+    },
+    {
+      "name": "modding",
+      "compile": {
+        "scopeRoot": "glossary",
+        "sectionsHeading": "Contents",
+        "crossGuideLinks": {
+          "ignoreGuides": [
+            "features",
+            "client",
             "developer",
             "appendix"
           ]
@@ -46,6 +64,7 @@
           "ignoreGuides": [
             "features",
             "client",
+            "modding",
             "appendix"
           ]
         }
@@ -60,6 +79,7 @@
           "ignoreGuides": [
             "features",
             "client",
+            "modding",
             "developer"
           ]
         }

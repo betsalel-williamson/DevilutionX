@@ -18,7 +18,7 @@ The Lua runtime is in `Source/lua/`, built on Lua 5.4 through the [sol2](https:/
 
 ## Modules and their docs
 
-Each module in `lua/modules/` builds a table or a usertype. Members are registered with the `LuaSetDoc*` helpers in `lua/metadoc.hpp`, which store a signature and a description beside each member. The in-game console uses them for completion, and `site/scripts/generate-reference.mjs` reads the same calls to write the [Lua API pages](../../client/lua-api/index.md). A member registered without a description shows an empty row there.
+Each module in `lua/modules/` builds a table or a usertype. Members are registered with the `LuaSetDoc*` helpers in `lua/metadoc.hpp`, which store a signature and a description beside each member. The in-game console uses them for completion, and `site/scripts/generate-reference.mjs` reads the same calls to write the [Lua API pages](../../modding/lua-api/index.md). A member registered without a description shows an empty row there.
 
 ## Events
 

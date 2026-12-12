@@ -12,6 +12,6 @@ Mods load in the order of the `[Mods]` section of `diablo.ini`, which is the ord
 
 ## Multiplayer
 
-A release build refuses to open a multiplayer game while any loose file overrides a Lua script (`.lua`), a [data table](../../glossary/data-table.md) (`.tsv`) or level data (`.sol`), whether in a mod folder or loose in the data folder. Every folder mod has an `init.lua`, so a mod meant for multiplayer must be packed as an archive. Debug builds skip this check.
+A release build refuses to open a multiplayer game while any loose file overrides a Lua script (`.lua`), a [data table](../glossary/data-table.md) (`.tsv`) or level data (`.sol`), whether in a mod folder or loose in the data folder. Every folder mod has an `init.lua`, so a mod meant for multiplayer must be packed as an archive. Debug builds skip this check.
 
 All players in a game should have the same mods on. A mod that changes game data or behaviour on one player's machine and not another's makes their games disagree.

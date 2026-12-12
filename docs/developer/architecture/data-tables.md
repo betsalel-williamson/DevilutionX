@@ -1,6 +1,6 @@
 # Data tables
 
-The game's numbers come from tab-separated tables under `txtdata/`, rather than from arrays in the code as in the original. [Game data tables](../../client/modding/data-tables.md) lists the tables from a modder's side.
+The game's numbers come from tab-separated tables under `txtdata/`, rather than from arrays in the code as in the original. [Game data tables](../../modding/data-tables.md) lists the tables from a modder's side.
 
 ## Reading a table
 

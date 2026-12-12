@@ -1,6 +1,6 @@
 # Game data tables
 
-DevilutionX reads the game's numbers from tab-separated tables in `txtdata/`, which ship in `devilutionx.mpq`. The [Hellfire](../../glossary/hellfire.md) mod carries its own versions under `mods/hf/txtdata/`. A mod changes the game's data by replacing a table, or by adding rows from Lua.
+DevilutionX reads the game's numbers from tab-separated tables in `txtdata/`, which ship in `devilutionx.mpq`. The [Hellfire](../glossary/hellfire.md) mod carries its own versions under `mods/hf/txtdata/`. A mod changes the game's data by replacing a table, or by adding rows from Lua.
 
 | Table | What it holds |
 | --- | --- |
@@ -37,4 +37,4 @@ To add monsters, items or classes without replacing the game's tables, load your
 | Items | `items.addItemDataFromTsv(path, baseMappingId)` or `items.addItemData(list, baseMappingId)` | `ItemDataLoaded` |
 | Unique items | `items.addUniqueItemDataFromTsv(path, baseMappingId)` or `items.addUniqueItemData(list, baseMappingId)` | `UniqueItemDataLoaded` |
 
-[The Lua API](../lua-api/index.md) gives the arguments of each call.
+[The Lua API](lua-api/index.md) gives the arguments of each call.

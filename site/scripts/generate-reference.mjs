@@ -5,7 +5,7 @@
  * - docs/client/settings/<category>.md: every diablo.ini setting declared in Source/options.cpp,
  *   with its INI key, its label and description as the settings menu shows them, its default and
  *   the values it takes.
- * - docs/client/lua-api/<module>.md: every function, property and event the Lua API documents
+ * - docs/modding/lua-api/<module>.md: every function, property and event the Lua API documents
  *   about itself, from the LuaSetDoc* calls in Source/lua/modules/ and the __doc_ keys of
  *   assets/lua/devilutionx/events.lua.
  *
@@ -485,8 +485,8 @@ function shards() {
     .filter((c) => !['Keymapping', 'Padmapping', 'Mods', 'Controller', 'NetMsg', 'Diablo', 'Hellfire'].includes(c.section))
     .map((c) => ({ dir: 'docs/client/settings', ...settingsShard(c, enums) }));
   const devFiles = ['Source/lua/modules/dev.cpp', ...readdirSync(join(repo, 'Source/lua/modules/dev'), { recursive: true }).filter((f) => f.endsWith('.cpp')).sort().map((f) => `Source/lua/modules/dev/${f.replaceAll('\\', '/')}`)];
-  const lua = Object.entries(MODULE_FILES).map(([mod, file]) => ({ dir: 'docs/client/lua-api', ...luaShard(mod, mod === 'dev' ? devFiles : [file]) }));
-  lua.push({ dir: 'docs/client/lua-api', ...eventsShard() });
+  const lua = Object.entries(MODULE_FILES).map(([mod, file]) => ({ dir: 'docs/modding/lua-api', ...luaShard(mod, mod === 'dev' ? devFiles : [file]) }));
+  lua.push({ dir: 'docs/modding/lua-api', ...eventsShard() });
   settings.push({ dir: 'docs/client/settings', ...bindingsShard('keymapping') }, { dir: 'docs/client/settings', ...bindingsShard('padmapping') });
   return [...settings, ...lua];
 }

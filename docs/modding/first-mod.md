@@ -2,7 +2,7 @@
 
 This mod shows a message when a game starts. It takes one file.
 
-1. Find the data folder, which [Saves and settings files](../saves-and-settings-files.md) locates for your system.
+1. Find the data folder, which [Saves and settings files](../client/saves-and-settings-files.md) locates for your system.
 2. In it, create the folder `mods/hello/lua/mods/hello/`.
 3. In that folder, create `init.lua`:
 
@@ -24,7 +24,7 @@ At start-up, the game looks in the data folder's `mods/` for folders that have a
 
 ## What a script can use
 
-A mod's script runs in a sandbox. It has Lua's `string`, `table`, `math`, `utf8` and `coroutine` libraries, the basic functions such as `pairs` and `pcall`, and `os.date`, `os.time` and `os.difftime`. It has no access to files or to the rest of `os`. `require` loads the game's modules, listed in [the Lua API](../lua-api/index.md), and other Lua files in the game's archives and in mods, by their path under `lua/` with dots for slashes.
+A mod's script runs in a sandbox. It has Lua's `string`, `table`, `math`, `utf8` and `coroutine` libraries, the basic functions such as `pairs` and `pcall`, and `os.date`, `os.time` and `os.difftime`. It has no access to files or to the rest of `os`. `require` loads the game's modules, listed in [the Lua API](lua-api/index.md), and other Lua files in the game's archives and in mods, by their path under `lua/` with dots for slashes.
 
 ## Replacing files
 
@@ -32,4 +32,4 @@ Any other file in the mod's folder replaces the game's file at the same path. Fo
 
 ## Sharing it
 
-Pack the folder's contents into `hello.mpq` with an [MPQ](../../glossary/mpq.md) tool such as [smpq](https://launchpad.net/smpq), and add a [manifest](manifest.md) to name and describe it. Players copy the archive into their `mods/` folder.
+Pack the folder's contents into `hello.mpq` with an [MPQ](../glossary/mpq.md) tool such as [smpq](https://launchpad.net/smpq), and add a [manifest](manifest.md) to name and describe it. Players copy the archive into their `mods/` folder.

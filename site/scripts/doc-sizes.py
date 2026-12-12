@@ -81,6 +81,7 @@ GROUPS = [
     ("Features", {"README.md": old["README.md"]}, now_files("docs/features"), "README.md"),
     ("Player guide", {n: old[n] for n in LEGACY_PLAYER}, now_files("docs/client"), "installing.md, manual/platforms/, privacy.md"),
     ("Contributor guide", {n: old[n] for n in LEGACY_DEV}, now_files("docs/developer"), "building.md, debug.md, BACKGROUND.md and the other contributor notes"),
+    ("Modder guide", {}, now_files("docs/modding"), "none"),
     ("Glossary", {}, now_files("docs/glossary"), "none"),
     ("Work log", {}, now_files("docs/appendix"), "none"),
 ]
@@ -99,7 +100,7 @@ QUESTIONS = [
     ("How do I build on Linux?", "docs/building.md", "docs/developer/building/linux.md"),
     ("How do I install the game on a Nintendo Switch?", "docs/installing.md", "docs/client/install/nintendo-switch.md"),
     ("What does each audio setting do?", None, "docs/client/settings/audio.md"),
-    ("Which Lua functions can a mod call on the player?", None, "docs/client/lua-api/player.md"),
+    ("Which Lua functions can a mod call on the player?", None, "docs/modding/lua-api/player.md"),
     ("How do I run the tests?", None, "docs/developer/testing.md"),
 ]
 questions = []
@@ -126,7 +127,7 @@ def rows(path, pattern):
 
 
 settings, _ = rows("docs/client/settings/*.md", r"^\| `[^`]+` \|")
-lua, lua_empty = rows("docs/client/lua-api/*.md", r"^\| `[^`]+` \| [a-z]")
+lua, lua_empty = rows("docs/modding/lua-api/*.md", r"^\| `[^`]+` \| [a-z]")
 
 
 def actions(path):

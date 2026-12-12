@@ -13,7 +13,7 @@ saveExtension=hsv
 programId=HRTL
 ```
 
-That is the manifest of the built-in [Hellfire](../../glossary/hellfire.md) mod, `mods/hf/manifest.ini`.
+That is the manifest of the built-in [Hellfire](../glossary/hellfire.md) mod, `mods/hf/manifest.ini`.
 
 | Key | What it does |
 | --- | --- |
@@ -24,7 +24,7 @@ That is the manifest of the built-in [Hellfire](../../glossary/hellfire.md) mod,
 | `homepage` | Where the mod lives online |
 | `license` | The mod's licence, as an identifier or a short text |
 | `saveExtension` | The extension of the saves made while the mod is on, without the dot, such as `hsv`. Without it, saves end in `.sv`. When several mods set one, the last loaded wins |
-| `programId` | Four characters that label games made with the mod in the multiplayer game list, such as `HRTL` for Hellfire. `DRTL` and `DSHR`, the labels of unmodded Diablo and the [shareware](../../glossary/shareware.md) game, are refused. When several mods set one, the last loaded wins |
+| `programId` | Four characters that label games made with the mod in the multiplayer game list, such as `HRTL` for Hellfire. `DRTL` and `DSHR`, the labels of unmodded Diablo and the [shareware](../glossary/shareware.md) game, are refused. When several mods set one, the last loaded wins |
 | `requires` | The name of a mod this one needs, which then loads first. Repeat the line for each mod |
 | `compatible` | The SHA-256 of an earlier release of this mod, as 64 hexadecimal digits, whose saves and games this release accepts. Repeat the line for each release. Invalid values are skipped |
 

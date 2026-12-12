@@ -1,6 +1,6 @@
 # Player guide
 
-How to install DevilutionX, set it up and play it, on every system it runs on. This guide is for players, and for the modders who build on the game. [About this guide](about-this-guide.md) says who it is written for.
+How to install DevilutionX, set it up and play it, on every system it runs on. This guide is for players who want to enjoy the game. Changing the game is in the [modder guide](../modding/index.md). [About this guide](about-this-guide.md) says who it is written for.
 
 ## Contents
 
@@ -13,5 +13,3 @@ How to install DevilutionX, set it up and play it, on every system it runs on. T
 - [Command-line options](command-line.md)
 - [Playing multiplayer](multiplayer.md)
 - [Troubleshooting](troubleshooting.md)
-- [Making mods](modding/index.md)
-- [The Lua API](lua-api/index.md)

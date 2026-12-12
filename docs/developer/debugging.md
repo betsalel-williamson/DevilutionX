@@ -12,7 +12,7 @@ Debug builds define `_DEBUG`. Everything on this page is compiled out of release
 
 Press <kbd>`</kbd> (the `OpenConsole` key action) to open the Lua console. It runs Lua in the game's sandbox. [`assets/lua/repl_prelude.lua`](../../assets/lua/repl_prelude.lua) loads the common modules into globals first, so `player`, `items`, `render` and `dev` are ready to use.
 
-The `dev` table holds the debug commands. It has the submodules `display`, `items`, `level`, `monsters`, `player`, `quests`, `search` and `towners`. For example, `dev.player.god()` toggles god mode, and `dev.level.seed()` prints the seed of the current level. The [dev module reference](../client/lua-api/dev.md) lists every function with its arguments; that page is generated from the code.
+The `dev` table holds the debug commands. It has the submodules `display`, `items`, `level`, `monsters`, `player`, `quests`, `search` and `towners`. For example, `dev.player.god()` toggles god mode, and `dev.level.seed()` prints the seed of the current level. The [dev module reference](../modding/lua-api/dev.md) lists every function with its arguments; that page is generated from the code.
 
 ## Command-line options
 

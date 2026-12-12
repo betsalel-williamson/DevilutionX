@@ -26,8 +26,8 @@
         "tokens": {
           "o200k": 4003,
           "llama3": 4028,
-          "gemma3": 4217,
-          "claude": 4386
+          "gemma3": 4216,
+          "claude": 4385
         }
       }
     },
@@ -45,13 +45,13 @@
         }
       },
       "now": {
-        "files": 70,
-        "words": 17863,
+        "files": 50,
+        "words": 11039,
         "tokens": {
-          "o200k": 29673,
-          "llama3": 29608,
-          "gemma3": 32090,
-          "claude": 32747
+          "o200k": 18754,
+          "llama3": 18730,
+          "gemma3": 20295,
+          "claude": 20783
         }
       }
     },
@@ -70,12 +70,36 @@
       },
       "now": {
         "files": 47,
-        "words": 9907,
+        "words": 9980,
         "tokens": {
-          "o200k": 19862,
-          "llama3": 19806,
-          "gemma3": 21697,
-          "claude": 22432
+          "o200k": 19962,
+          "llama3": 19907,
+          "gemma3": 21803,
+          "claude": 22537
+        }
+      }
+    },
+    {
+      "name": "Modder guide",
+      "from": "none",
+      "before": {
+        "files": 0,
+        "words": 0,
+        "tokens": {
+          "o200k": 0,
+          "llama3": 0,
+          "gemma3": 0,
+          "claude": 0
+        }
+      },
+      "now": {
+        "files": 21,
+        "words": 7113,
+        "tokens": {
+          "o200k": 11295,
+          "llama3": 11258,
+          "gemma3": 12200,
+          "claude": 12384
         }
       }
     },
@@ -94,10 +118,10 @@
       },
       "now": {
         "files": 15,
-        "words": 1006,
+        "words": 1009,
         "tokens": {
-          "o200k": 1783,
-          "llama3": 1793,
+          "o200k": 1786,
+          "llama3": 1796,
           "gemma3": 1912,
           "claude": 1964
         }
@@ -118,12 +142,12 @@
       },
       "now": {
         "files": 4,
-        "words": 1508,
+        "words": 1510,
         "tokens": {
-          "o200k": 3501,
-          "llama3": 3480,
-          "gemma3": 4195,
-          "claude": 3864
+          "o200k": 3505,
+          "llama3": 3484,
+          "gemma3": 4199,
+          "claude": 3868
         }
       }
     }
@@ -140,13 +164,13 @@
       }
     },
     "now": {
-      "files": 148,
-      "words": 32968,
+      "files": 149,
+      "words": 33335,
       "tokens": {
-        "o200k": 58822,
-        "llama3": 58715,
-        "gemma3": 64111,
-        "claude": 65393
+        "o200k": 59305,
+        "llama3": 59203,
+        "gemma3": 64625,
+        "claude": 65921
       }
     }
   },
@@ -161,8 +185,8 @@
     }
   },
   "shards": {
-    "count": 148,
-    "median_tokens": 307,
+    "count": 149,
+    "median_tokens": 306,
     "max_tokens": 2196,
     "old_median_tokens": 506,
     "old_max_tokens": 6531
@@ -232,7 +256,7 @@
       "question": "Which Lua functions can a mod call on the player?",
       "before": null,
       "now": {
-        "file": "docs/client/lua-api/player.md",
+        "file": "docs/modding/lua-api/player.md",
         "words": 371,
         "tokens": {
           "o200k": 551,

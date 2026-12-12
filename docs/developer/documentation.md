@@ -7,7 +7,8 @@ These docs are written as small Markdown files, called shards, and kept with [Me
 | Folder | Guide | Readers |
 | --- | --- | --- |
 | `docs/features/` | Features guide | Anyone who wants to know what DevilutionX does and promises. |
-| `docs/client/` | Player guide | Players and modders. |
+| `docs/client/` | Player guide | Players who want to install and play the game. |
+| `docs/modding/` | Modder guide | Modders who change the game's data, art and scripts. |
 | `docs/developer/` | Contributor guide | People who change the code, data or docs. |
 | `docs/glossary/` | Glossary | Terms the other guides link to. |
 | `docs/appendix/` | Work log | The record of how these docs were written and checked. |
@@ -18,7 +19,7 @@ The older files at the top of `docs/`, such as `building.md` and `installing.md`
 
 ## Generated reference pages
 
-The settings pages, the key and controller binding tables and the Lua API pages are generated from the code by [`site/scripts/generate-reference.mjs`](../../site/scripts/generate-reference.mjs). It reads `Source/options.cpp`, `Source/options.h`, `Source/diablo.cpp` and the Lua modules in `Source/lua/modules/`. Each generated page starts with a comment that names its source. Don't edit those pages; change the code, then regenerate them:
+The settings pages and the key and controller binding tables in the player guide, and the Lua API pages in the modder guide, are generated from the code by [`site/scripts/generate-reference.mjs`](../../site/scripts/generate-reference.mjs). It reads `Source/options.cpp`, `Source/options.h`, `Source/diablo.cpp` and the Lua modules in `Source/lua/modules/`. Each generated page starts with a comment that names its source. Don't edit those pages; change the code, then regenerate them:
 
 ```sh
 cd site

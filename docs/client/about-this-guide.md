@@ -1,5 +1,12 @@
 # About this guide
 
-This guide is written for **players**: people who own Diablo or [Hellfire](../glossary/hellfire.md), or have the [shareware](../glossary/shareware.md) game, and want to play it with DevilutionX. It assumes you can copy files and unzip an archive, and nothing about programming. Its last two parts are for **modders**, who change the game's data or script it in Lua.
+**Persona: the player.** This guide is for people who want to play Diablo again, often a game they loved years ago, on the computer, phone or console they have now. They own Diablo or [Hellfire](../glossary/hellfire.md), or want to try the free [shareware](../glossary/shareware.md) game. They can copy files and unzip an archive. They don't want to learn about programming, mods or the game's code, and they want the game to feel the way they remember it, with a few comforts.
 
-What each feature does and why it works the way it does is in the [features guide](../features/index.md). How to build DevilutionX from its source is in the [contributor guide](../developer/index.md).
+What a player needs from these pages:
+
+- how to get the game data and install DevilutionX on their system;
+- the controls and quirks of their system;
+- how to change a setting, play with friends, and fix a problem;
+- how the game plays: classes, difficulty, quests and shops, as the code decides them.
+
+Changing the game is in the [modder guide](../modding/index.md). What each feature promises is in the [features guide](../features/index.md), and building DevilutionX from source is in the [contributor guide](../developer/index.md).

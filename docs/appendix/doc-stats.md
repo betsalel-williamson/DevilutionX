@@ -8,12 +8,13 @@ How the docs compare with the docs at upstream commit [`080011e`](https://github
 
 | Guide | Started from | Files before | Files now | Words before | Words now | o200k tokens before | o200k tokens now | Claude tokens now |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Features | README.md | 1 | 12 | 530 | 2,684 | 2,257 | 4,003 | 4,386 |
-| Player guide | installing.md, manual/platforms/, privacy.md | 13 | 70 | 4,664 | 17,863 | 9,378 | 29,673 | 32,747 |
-| Contributor guide | building.md, debug.md, BACKGROUND.md and the other contributor notes | 8 | 47 | 4,465 | 9,907 | 9,651 | 19,862 | 22,432 |
-| Glossary | none | 0 | 15 | 0 | 1,006 | 0 | 1,783 | 1,964 |
-| Work log | none | 0 | 4 | 0 | 1,508 | 0 | 3,501 | 3,864 |
-| **Total** |  | 22 | 148 | 9,659 | 32,968 | 21,286 | 58,822 | 65,393 |
+| Features | README.md | 1 | 12 | 530 | 2,684 | 2,257 | 4,003 | 4,385 |
+| Player guide | installing.md, manual/platforms/, privacy.md | 13 | 50 | 4,664 | 11,039 | 9,378 | 18,754 | 20,783 |
+| Contributor guide | building.md, debug.md, BACKGROUND.md and the other contributor notes | 8 | 47 | 4,465 | 9,980 | 9,651 | 19,962 | 22,537 |
+| Modder guide | none | 0 | 21 | 0 | 7,113 | 0 | 11,295 | 12,384 |
+| Glossary | none | 0 | 15 | 0 | 1,009 | 0 | 1,786 | 1,964 |
+| Work log | none | 0 | 4 | 0 | 1,510 | 0 | 3,505 | 3,868 |
+| **Total** |  | 22 | 149 | 9,659 | 33,335 | 21,286 | 59,305 | 65,921 |
 
 Of the new pages, 23 (14,709 o200k tokens) are generated from the code, so they can't drift from it.
 
@@ -26,10 +27,10 @@ The old docs kept each subject in one long file, so a reader or an agent loaded 
 | How do I build on Linux? | 6,531 (`docs/building.md`) | 387 (`docs/developer/building/linux.md`) |
 | How do I install the game on a Nintendo Switch? | 3,362 (`docs/installing.md`) | 166 (`docs/client/install/nintendo-switch.md`) |
 | What does each audio setting do? | not documented | 626 (`docs/client/settings/audio.md`) |
-| Which Lua functions can a mod call on the player? | not documented | 551 (`docs/client/lua-api/player.md`) |
+| Which Lua functions can a mod call on the player? | not documented | 551 (`docs/modding/lua-api/player.md`) |
 | How do I run the tests? | not documented | 794 (`docs/developer/testing.md`) |
 
-The median page is 307 tokens now, against 506 before; the largest is 2,196, against 6,531.
+The median page is 306 tokens now, against 506 before; the largest is 2,196, against 6,531.
 
 ## Reference coverage
 

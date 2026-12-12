@@ -22,6 +22,7 @@ const BASE = '/DevilutionX';
 export const GUIDES = [
   { dir: 'features', url: 'features', label: 'Features' },
   { dir: 'client', url: 'players', label: 'Player guide' },
+  { dir: 'modding', url: 'modders', label: 'Modder guide' },
   { dir: 'developer', url: 'contributors', label: 'Contributor guide' },
   { dir: 'glossary', url: 'glossary', label: 'Glossary' },
   { dir: 'appendix', url: 'work-log', label: 'Work log' },
