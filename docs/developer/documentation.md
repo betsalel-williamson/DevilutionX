@@ -44,6 +44,6 @@ It regenerates the reference pages, compiles every guide and checks the links an
 
 ## The docs site
 
-The site in `site/` uses [Astro Starlight](https://starlight.astro.build/). `npm run dev` copies the shards into the site and serves it at `http://localhost:4321/DevilutionX/`; `npm run build` writes the static site to `site/dist/`. The [docs site workflow](../../.github/workflows/docs-site.yml) runs the check and the build on pull requests, and publishes the site to GitHub Pages from `master`.
+The site in `site/` uses [Astro Starlight](https://starlight.astro.build/). `npm run dev` copies the shards into the site and serves it at `http://localhost:4321/DevilutionX/`; `npm run build` writes the static site to `site/dist/`. The [docs site workflow](../../.github/workflows/docs-site.yml) runs the check and the build on pull requests, and publishes the site to GitHub Pages from `master` and from this edition's working branch, `claude/project-thread-0ecfhv`.
 
 The site uses open-licensed fonts (Cinzel, EB Garamond and IBM Plex Mono, all under the SIL Open Font License) and no game art or logos.

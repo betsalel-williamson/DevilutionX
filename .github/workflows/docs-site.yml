@@ -1,11 +1,12 @@
 name: Docs site
 
 # Checks the Merlon Docs shards under docs/, builds the Astro site in site/, and publishes it
-# to GitHub Pages from master. One-time setup: Settings > Pages > Source: GitHub Actions.
+# to GitHub Pages from master and from the docs branch. One-time setup: Settings > Pages > Source:
+# GitHub Actions, and allow the docs branch under Settings > Environments > github-pages.
 
 on:
   push:
-    branches: [master]
+    branches: [master, claude/project-thread-0ecfhv]
     paths:
       - 'docs/**'
       - 'site/**'
@@ -53,6 +54,9 @@ jobs:
         run: npm run docs:check
       - name: Build the site
         run: npm run build
+        env:
+          # Edit and source links point at the branch the site was built from.
+          DOCS_BRANCH: ${{ github.head_ref || github.ref_name }}
       - name: Check the built site's internal links
         run: npm run links
       - if: github.event_name != 'pull_request'
@@ -61,7 +65,7 @@ jobs:
           path: site/dist
 
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/claude/project-thread-0ecfhv')
     needs: build
     runs-on: ubuntu-24.04
     permissions:

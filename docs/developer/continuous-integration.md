@@ -1,6 +1,6 @@
 # Continuous integration
 
-GitHub Actions runs the workflows in [`.github/workflows/`](../../.github/workflows/). Most run on pushes to `master` and on pull requests, and skip changes that touch only `docs/**` or Markdown files.
+GitHub Actions runs the workflows in [`.github/workflows/`](../../.github/workflows/). Most run on pushes to `master` and on pull requests, and skip changes that touch only `docs/**` or Markdown files. In this fork, the build and check workflows skip draft pull requests and run when a pull request is marked ready, so a draft can iterate quickly; the docs site workflow still runs on drafts.
 
 ## Checks
 
