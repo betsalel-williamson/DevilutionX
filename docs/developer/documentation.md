@@ -1,0 +1,49 @@
+# Documentation
+
+These docs are written as small Markdown files, called shards, and kept with [Merlon Docs](https://github.com/Merlon-Docs/merlon). The shards are the source. The [docs site](https://betsalel-williamson.github.io/DevilutionX/) is built from them, and nothing in it is edited by hand.
+
+## Where the shards are
+
+| Folder | Guide | Readers |
+| --- | --- | --- |
+| `docs/features/` | Features guide | Anyone who wants to know what DevilutionX does and promises. |
+| `docs/client/` | Player guide | Players and modders. |
+| `docs/developer/` | Contributor guide | People who change the code, data or docs. |
+| `docs/glossary/` | Glossary | Terms the other guides link to. |
+| `docs/appendix/` | Work log | The record of how these docs were written and checked. |
+
+[`docs/merlon.config.json`](../merlon.config.json) lists the guides. Each shard does one job: one task, one concept or one reference table. A page links to another page rather than repeating it. The docs describe the code as it is now; plans and wishes go in GitHub issues.
+
+The older files at the top of `docs/`, such as `building.md` and `installing.md`, carry a banner that says they are ready to archive. Their content now lives in the shards.
+
+## Generated reference pages
+
+The settings pages, the key and controller binding tables and the Lua API pages are generated from the code by [`site/scripts/generate-reference.mjs`](../../site/scripts/generate-reference.mjs). It reads `Source/options.cpp`, `Source/options.h`, `Source/diablo.cpp` and the Lua modules in `Source/lua/modules/`. Each generated page starts with a comment that names its source. Don't edit those pages; change the code, then regenerate them:
+
+```sh
+cd site
+npm install
+npm run docs:generate
+```
+
+The check below fails when a generated page is out of date, so a change to an option or a Lua function needs its page regenerated in the same pull request.
+
+## Changing the docs
+
+1. Edit the shard. Use `/merlon-docs` when an agent does the work; the skill is installed in `.claude/skills/merlon-docs/`.
+2. Check every statement against the code, and link the file it comes from.
+3. Run the check from `site/`:
+
+```sh
+npm run docs:check
+```
+
+It regenerates the reference pages, compiles every guide and checks the links and the docs tree. It doesn't check that the prose is right; review does that.
+
+4. When a change fixes a mistake in the old docs, add a row to [`docs/appendix/errata.csv`](../appendix/errata.csv). The [work log](../appendix/index.md) says how.
+
+## The docs site
+
+The site in `site/` uses [Astro Starlight](https://starlight.astro.build/). `npm run dev` copies the shards into the site and serves it at `http://localhost:4321/DevilutionX/`; `npm run build` writes the static site to `site/dist/`. The [docs site workflow](../../.github/workflows/docs-site.yml) runs the check and the build on pull requests, and publishes the site to GitHub Pages from `master`.
+
+The site uses open-licensed fonts (Cinzel, EB Garamond and IBM Plex Mono, all under the SIL Open Font License) and no game art or logos.

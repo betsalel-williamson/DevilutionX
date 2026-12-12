@@ -37,3 +37,23 @@ newline at the end of every file, no trailing whitespace, and tabs for
 indentation unless the file type says otherwise (e.g. spaces for `.md`,
 `.py`, `.lua`, `.yml`, `.cmake`, `CMakeLists.txt`). C++ formatting is defined
 by `.clang-format`.
+
+## Documentation
+
+This repository uses [Merlon Docs](https://github.com/Merlon-Docs/merlon).
+Shards under `docs/developer/`, `docs/features/`, `docs/client/` and
+`docs/glossary/` are the source of truth, and `docs/merlon.config.json` lists
+the guides. The docs site under `site/` is built from them.
+
+- The `merlon-docs` skill is installed in `.claude/skills/merlon-docs/`, and
+  `skills-lock.json` pins it. Refresh it with
+  `npx skills add Merlon-Docs/merlon --skill merlon-docs --agent claude-code`;
+  never hand-edit the installed copy.
+- For documentation work, and for any change to behaviour that a shard
+  describes, invoke `/merlon-docs` and update the shard in the same change.
+- After shard edits, run `npm run docs:check` in `site/`. It compiles the
+  guides and checks links and the docs tree, not whether the prose is right.
+- Do not hand-edit files that contain `<!-- merlon-shard:` markers.
+- Record each reviewed unit in `site/data/migration-units.csv`, and each
+  change that fixes a mistake in the old docs in `docs/appendix/errata.csv`.
+  [The work log](docs/appendix/index.md) says how.

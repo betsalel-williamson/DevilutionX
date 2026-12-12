@@ -476,3 +476,6 @@ uwp-project/Assets/ui_art
 /compile_commands.json
 /tools/tmp
 *.bak
+
+# Merlon Docs compile output
+docs/_build/
