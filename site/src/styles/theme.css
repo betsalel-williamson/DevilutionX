@@ -282,3 +282,22 @@ starlight-toc a,
 mobile-starlight-toc a {
   font-size: var(--sl-text-sm);
 }
+
+/* Mermaid diagrams: centred, never wider than the page, and scrollable if a label can't shrink. */
+.dx-diagram {
+  margin: 1.5rem 0;
+  overflow-x: auto;
+  text-align: center;
+}
+.dx-diagram pre.mermaid {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin: 0 auto;
+  font-family: var(--sl-font);
+  color: transparent; /* hide the source until it is drawn */
+}
+.dx-diagram svg {
+  max-width: 100%;
+  height: auto;
+}

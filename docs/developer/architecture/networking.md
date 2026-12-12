@@ -2,6 +2,15 @@
 
 Multiplayer keeps every player's copy of the game in step by exchanging each player's actions, not the whole game state. The code is in three layers.
 
+```mermaid
+flowchart TD
+  G["Game protocol<br/>multi.cpp, msg.cpp, nthread.cpp"] --> S["Storm replacement<br/>storm/storm_net.cpp"]
+  S --> N["Transports<br/>dvlnet/"]
+  N --> T1["TCP<br/>client and server"]
+  N --> T2["ZeroTier<br/>peer to peer"]
+  N --> T3["Loopback<br/>offline"]
+```
+
 ## Transports: Source/dvlnet/
 
 `abstract_net::MakeNet` in `abstract_net.cpp` picks a transport for the connection the player chose:

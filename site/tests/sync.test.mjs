@@ -32,3 +32,9 @@ test('convert takes the title from the heading and rewrites links outside code f
   assert.match(text, /\[x\]\(\/DevilutionX\/players\/command-line\/\)/);
   assert.match(text, /```\n\[y\]\(\.\.\/command-line\.md\)\n```/);
 });
+
+test('a mermaid fence becomes a diagram block, escaped, with no blank lines', () => {
+  const { text } = convert('# T\n\n```mermaid\nflowchart TD\n\n  A["a<br/>b"] --> B\n```\n\nAfter.\n', shard);
+  assert.match(text, /<figure class="dx-diagram"><pre class="mermaid">flowchart TD\n  A\["a&lt;br\/&gt;b"\] --&gt; B<\/pre><\/figure>\n\nAfter\./);
+  assert.doesNotMatch(text, /```mermaid/);
+});

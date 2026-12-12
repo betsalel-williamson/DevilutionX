@@ -6,6 +6,15 @@ Anything that flies, burns or lingers is a *missile*: an arrow, a fireball, a wa
 
 `CastSpell` in `Source/spells.cpp` adds one missile for each entry in the spell's `missiles` column, through `AddMissile`. Charged Bolt adds extra bolts as its level rises. If any missile fizzles, for example because the target is out of reach, the spell costs nothing; otherwise `ConsumeSpell` takes the mana, scroll or staff charge.
 
+```mermaid
+flowchart TD
+  C["CastSpell"] --> A["AddMissile for each<br/>of the spell's missiles"]
+  A --> F["addFn: set up speed,<br/>range and damage"]
+  F --> P["processFn every tick:<br/>move and check hits"]
+  P --> H["MonsterMHit:<br/>hit, resist or miss"]
+  A -- "none fizzled" --> M["ConsumeSpell:<br/>pay mana, scroll or charge"]
+```
+
 A spell's level is the level the hero has learned from books plus any bonus from items (`GetSpellLevel` in `Source/player.h`). Its mana cost (`GetManaAmount`) is the `manaCost` column minus `manaMultiplier` for each level after the first, then multiplied by the class's `manaCost` factor, and never less than `minMana`. A few spells have their own rules: Firebolt's reduction is halved, Healing and Heal Other cost more as the character levels up, and a cost of 255 means all of the hero's base mana.
 
 ## A missile's life

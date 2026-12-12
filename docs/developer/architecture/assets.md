@@ -10,6 +10,17 @@ The lookup tries these places in order and takes the first match:
 2. **Open archives** (`MpqArchives`), from the highest priority to the lowest. Mod archives get priorities from 10000 up, in load order, so a later mod's archive wins over an earlier one's, and every mod wins over the game's own archives.
 3. **The assets folder** beside the program, in builds that ship `assets/` loose rather than packed in `devilutionx.mpq`.
 
+```mermaid
+flowchart TD
+  R["The game asks for a file"] --> O{"In a mod's loose folder,<br/>or the data folder?"}
+  O -- "yes" --> U["Use it"]
+  O -- "no" --> M{"In an open archive?<br/>Mods first, then the game's"}
+  M -- "yes" --> U
+  M -- "no" --> A{"In assets/<br/>beside the program?"}
+  A -- "yes" --> U
+  A -- "no" --> X["Not found"]
+```
+
 ## The archives
 
 | Archive | Opened by | Holds |

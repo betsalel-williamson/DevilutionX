@@ -70,12 +70,12 @@
       },
       "now": {
         "files": 56,
-        "words": 14122,
+        "words": 14912,
         "tokens": {
-          "o200k": 26636,
-          "llama3": 26612,
-          "gemma3": 28958,
-          "claude": 29677
+          "o200k": 28445,
+          "llama3": 28427,
+          "gemma3": 30910,
+          "claude": 31573
         }
       }
     },
@@ -94,12 +94,12 @@
       },
       "now": {
         "files": 21,
-        "words": 7240,
+        "words": 7306,
         "tokens": {
-          "o200k": 11506,
-          "llama3": 11469,
-          "gemma3": 12430,
-          "claude": 12626
+          "o200k": 11621,
+          "llama3": 11585,
+          "gemma3": 12554,
+          "claude": 12747
         }
       }
     },
@@ -142,12 +142,12 @@
       },
       "now": {
         "files": 5,
-        "words": 3028,
+        "words": 3048,
         "tokens": {
-          "o200k": 6256,
-          "llama3": 6223,
-          "gemma3": 7634,
-          "claude": 6665
+          "o200k": 6344,
+          "llama3": 6311,
+          "gemma3": 7740,
+          "claude": 6752
         }
       }
     }
@@ -165,12 +165,12 @@
     },
     "now": {
       "files": 164,
-      "words": 40635,
+      "words": 41511,
       "tokens": {
-        "o200k": 71142,
-        "llama3": 71056,
-        "gemma3": 77839,
-        "claude": 78349
+        "o200k": 73154,
+        "llama3": 73075,
+        "gemma3": 80021,
+        "claude": 80453
       }
     }
   },
@@ -186,8 +186,8 @@
   },
   "shards": {
     "count": 164,
-    "median_tokens": 328,
-    "max_tokens": 2671,
+    "median_tokens": 333,
+    "max_tokens": 2759,
     "old_median_tokens": 506,
     "old_max_tokens": 6531
   },
@@ -307,12 +307,12 @@
       },
       "now": {
         "min": 51,
-        "p25": 152,
-        "median": 328,
-        "p75": 586,
-        "p90": 901,
-        "max": 2671,
-        "sum": 71142
+        "p25": 159,
+        "median": 334,
+        "p75": 628,
+        "p90": 934,
+        "max": 2759,
+        "sum": 73154
       }
     },
     "llama3": {
@@ -327,12 +327,12 @@
       },
       "now": {
         "min": 49,
-        "p25": 150,
-        "median": 332,
-        "p75": 586,
-        "p90": 903,
-        "max": 2659,
-        "sum": 71056
+        "p25": 158,
+        "median": 334,
+        "p75": 623,
+        "p90": 936,
+        "max": 2747,
+        "sum": 73075
       }
     },
     "gemma3": {
@@ -347,12 +347,12 @@
       },
       "now": {
         "min": 55,
-        "p25": 172,
-        "median": 351,
-        "p75": 631,
-        "p90": 996,
-        "max": 3342,
-        "sum": 77839
+        "p25": 176,
+        "median": 368,
+        "p75": 688,
+        "p90": 1016,
+        "max": 3448,
+        "sum": 80021
       }
     },
     "claude": {
@@ -367,24 +367,24 @@
       },
       "now": {
         "min": 58,
-        "p25": 174,
-        "median": 362,
-        "p75": 660,
-        "p90": 965,
-        "max": 2722,
-        "sum": 78349
+        "p25": 180,
+        "median": 368,
+        "p75": 681,
+        "p90": 1021,
+        "max": 2808,
+        "sum": 80453
       }
     }
   },
   "compiled": [
     {
       "file": "docs/_build/appendix.md",
-      "words": 3094,
+      "words": 3114,
       "tokens": {
-        "o200k": 6431,
-        "llama3": 6397,
-        "gemma3": 7814,
-        "claude": 6874
+        "o200k": 6519,
+        "llama3": 6485,
+        "gemma3": 7920,
+        "claude": 6961
       }
     },
     {
@@ -399,12 +399,12 @@
     },
     {
       "file": "docs/_build/developer.md",
-      "words": 15557,
+      "words": 16347,
       "tokens": {
-        "o200k": 29908,
-        "llama3": 29892,
-        "gemma3": 32486,
-        "claude": 33404
+        "o200k": 31717,
+        "llama3": 31707,
+        "gemma3": 34438,
+        "claude": 35300
       }
     },
     {
@@ -419,22 +419,22 @@
     },
     {
       "file": "docs/_build/guides.md",
-      "words": 43539,
+      "words": 44415,
       "tokens": {
-        "o200k": 78646,
-        "llama3": 78555,
-        "gemma3": 86004,
-        "claude": 86969
+        "o200k": 80658,
+        "llama3": 80574,
+        "gemma3": 88186,
+        "claude": 89073
       }
     },
     {
       "file": "docs/_build/modding.md",
-      "words": 7909,
+      "words": 7975,
       "tokens": {
-        "o200k": 13157,
-        "llama3": 13110,
-        "gemma3": 14193,
-        "claude": 14485
+        "o200k": 13272,
+        "llama3": 13226,
+        "gemma3": 14317,
+        "claude": 14606
       }
     }
   ],
@@ -557,24 +557,41 @@
         "gemma3": 10119,
         "claude": 9864
       }
+    },
+    {
+      "commit": "5bb22c4f1c0846761b54b8f0749b12970ead10e0",
+      "subject": "Give technical readers the docs' read and write costs in detail",
+      "files": 3,
+      "touched": {
+        "o200k": 4179,
+        "llama3": 4163,
+        "gemma3": 5112,
+        "claude": 4336
+      },
+      "added": {
+        "o200k": 2815,
+        "llama3": 2803,
+        "gemma3": 3521,
+        "claude": 2854
+      }
     }
   ],
   "edit": {
     "o200k": {
       "before": 506,
-      "now": 328
+      "now": 334
     },
     "llama3": {
       "before": 505,
-      "now": 332
+      "now": 334
     },
     "gemma3": {
       "before": 578,
-      "now": 351
+      "now": 368
     },
     "claude": {
       "before": 599,
-      "now": 362
+      "now": 368
     }
   },
   "method": {
@@ -598,6 +615,6 @@
     "inputAll": 127205013,
     "cacheReadShare": 0.9928,
     "shards": 164,
-    "wordsNow": 40635
+    "wordsNow": 41511
   }
 }

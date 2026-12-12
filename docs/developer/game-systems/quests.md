@@ -6,6 +6,18 @@ Each quest is a row of `assets/txtdata/quests/questdat.tsv`, read by `Source/tab
 
 `InitQuests` in `Source/quests.cpp` runs at the start of each game:
 
+```mermaid
+flowchart TD
+  A["New game"] --> S{"Shareware?"}
+  S -- "yes" --> N["No quests"]
+  S -- "no" --> M{"Multiplayer, without<br/>Full quests?"}
+  M -- "yes" --> MP["Multiplayer quests<br/>on their qdmultlvl"]
+  M -- "no" --> SP["Every quest<br/>on its qdlvl"]
+  SP --> R{"Randomize Quests on?"}
+  R -- "yes" --> D["Drop one quest<br/>from each group"]
+  R -- "no" --> K["Keep them all"]
+```
+
 1. In single player, every quest starts waiting on its `qdlvl`. In multiplayer, only quests that are not single-player only do, on their `qdmultlvl`. The *Full quests in Multiplayer* setting makes a multiplayer game use the single-player quests (`UseMultiplayerQuests` in `Source/tables/questdat.cpp`).
 2. With the *Randomize Quests* setting on, which is the default, a single-player game drops one quest from each of these groups (`InitialiseQuestPools`), choosing with the seed of level 15, so the game seed decides which quests a game gets:
 

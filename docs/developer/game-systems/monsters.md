@@ -12,6 +12,15 @@ A monster type is a row of `assets/txtdata/monsters/monstdat.tsv`, and a unique 
 
 `ProcessMonsters` runs every live monster once a tick:
 
+```mermaid
+flowchart TD
+  A["Regain some life"] --> B["Multiplayer: reseed<br/>from the monster's aiSeed"]
+  B --> C["Sees a player?<br/>Become active"]
+  C --> D["Run its AI function:<br/>choose a new mode"]
+  D --> E["Carry out the mode:<br/>walk, attack, cast"]
+  E --> F["Advance the animation"]
+```
+
 1. A wounded monster regains life: its level ÷ 2 in 64ths of a hit point (its level, for a level-1 monster).
 2. In multiplayer, the random generator is reseeded from the monster's own `aiSeed`, so every client makes the same decision for it.
 3. A monster that sees a player becomes active, and stays active for 255 ticks after it loses sight of them.

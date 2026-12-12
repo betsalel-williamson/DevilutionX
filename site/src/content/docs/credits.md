@@ -22,6 +22,7 @@ DevilutionX, including these docs, is released under the [Sustainable Use Licens
 
 - Headings are set in [Cinzel](https://github.com/NDISCOVER/Cinzel) by Natanael Gama, text in [EB Garamond](https://github.com/octaviopardo/EBGaramond12) by Georg Duffner and Octavio Pardo, and code in [IBM Plex Mono](https://github.com/IBM/plex) by IBM. All three are under the [SIL Open Font License 1.1](https://openfontlicense.org/), and are served from the site through [Fontsource](https://fontsource.org/).
 - The site is built with [Astro](https://astro.build/) and [Starlight](https://starlight.astro.build/).
+- Diagrams are drawn in the browser by [Mermaid](https://mermaid.js.org/), under the MIT License, from the `mermaid` blocks in the shards.
 - The site uses no game art and no Blizzard logos. Its colors and ornaments are made with CSS.
 
 ## Trademarks

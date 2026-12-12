@@ -12,6 +12,16 @@ The Lua runtime is in `Source/lua/`, built on Lua 5.4 through the [sol2](https:/
 4. Call the handlers registered with `AddModsChangedHandler`, reload sounds, and reload every data table.
 5. Fire `LoadModsComplete`.
 
+```mermaid
+flowchart TD
+  A["LuaInitialize"] --> B["LuaReloadActiveMods"]
+  C["A mod is turned<br/>on or off"] --> B
+  B --> D["Load the active mods'<br/>archives and folders"]
+  D --> E["Run each mod's init.lua<br/>in its own sandbox"]
+  E --> F["Reload sounds<br/>and data tables"]
+  F --> G["Fire LoadModsComplete"]
+```
+
 ## The sandbox
 
 `CreateLuaSandbox` gives each mod an environment with only safe globals: the basic functions, the `string`, `table`, `math`, `utf8` and `coroutine` libraries, three time functions from `os`, `print`, and a `require` that loads from the game's assets. The `debug` library is there in debug builds only.

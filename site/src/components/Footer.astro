@@ -1,0 +1,56 @@
+---
+// Starlight's footer, plus the script that draws Mermaid diagrams (plugins/remark-mermaid.mjs).
+import Default from '@astrojs/starlight/components/Footer.astro';
+---
+
+<Default><slot /></Default>
+
+<script>
+  const blocks = [...document.querySelectorAll<HTMLElement>('pre.mermaid')];
+  if (blocks.length) {
+    for (const b of blocks) b.dataset.source = b.textContent ?? '';
+    const { default: mermaid } = await import('mermaid');
+
+    // Colours from the site theme, so diagrams match the page in dark and light.
+    const palette = () => {
+      const css = getComputedStyle(document.documentElement);
+      const v = (name: string) => css.getPropertyValue(name).trim();
+      return {
+        background: v('--sl-color-black'),
+        primaryColor: v('--sl-color-gray-6'),
+        primaryBorderColor: v('--dx-gold'),
+        primaryTextColor: v('--sl-color-white'),
+        secondaryColor: v('--sl-color-gray-5'),
+        tertiaryColor: v('--sl-color-gray-6'),
+        lineColor: v('--sl-color-gray-2'),
+        textColor: v('--sl-color-white'),
+        clusterBkg: v('--sl-color-gray-6'),
+        clusterBorder: v('--sl-color-gray-4'),
+        edgeLabelBackground: v('--sl-color-black'),
+        fontFamily: "'EB Garamond', Garamond, serif",
+        fontSize: '18px',
+      };
+    };
+
+    const draw = async () => {
+      mermaid.initialize({
+        startOnLoad: false,
+        securityLevel: 'strict',
+        theme: 'base',
+        themeVariables: palette(),
+        flowchart: { useMaxWidth: true, htmlLabels: true, curve: 'basis', nodeSpacing: 28, rankSpacing: 36, padding: 10 },
+        sequence: { useMaxWidth: true, mirrorActors: false },
+      });
+      for (const b of blocks) {
+        b.removeAttribute('data-processed');
+        b.textContent = b.dataset.source ?? '';
+      }
+      await document.fonts.ready;
+      await mermaid.run({ nodes: blocks });
+    };
+
+    await draw();
+    // Redraw when the reader switches between dark and light.
+    new MutationObserver(() => draw()).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  }
+</script>

@@ -6,6 +6,17 @@ The game draws in 8-bit colour, as the original did: every frame is drawn into `
 
 `DrawAndBlit` in `Source/engine/render/scrollrt.cpp` draws each frame:
 
+```mermaid
+flowchart TD
+  F["DrawAndBlit"] --> V["DrawView"]
+  V --> G["DrawGame"]
+  G --> FL["DrawFloor:<br/>every floor tile"]
+  G --> TC["DrawTileContent: walls,<br/>objects, monsters, players"]
+  V --> O["Overlays and<br/>open panels"]
+  F --> P["Control panel, flasks,<br/>belt: changed parts only"]
+  F --> X["Experience bar"]
+```
+
 1. `DrawView` draws the game world (`DrawGame`) and the automap if it is open, then everything that sits over the world: item labels, the monster health bar and floating numbers from `Source/qol/`, the open side panels (inventory, character, spell book, quest log, stash, stores), messages and menus, and the upper half of the flasks.
 2. `DrawAndBlit` then draws the control panel, the lower flasks, the belt and the buttons, but only the parts that have changed since the last frame, unless the screen is wider than the control panel.
 3. The experience bar, and the optional life and mana numbers and floating info box, are drawn last.

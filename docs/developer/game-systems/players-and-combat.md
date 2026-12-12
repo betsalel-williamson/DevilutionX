@@ -20,6 +20,16 @@ and base mana the same way from `adjMana`, `lvlMana`, `chrMana` and base magic. 
 
 `PlrHitMonst` in `Source/player.cpp` decides whether a swing hits and for how much.
 
+```mermaid
+flowchart TD
+  A["Swing"] --> H{"Roll under the<br/>chance to hit?<br/>5 to 95%"}
+  H -- "no" --> M["Miss"]
+  H -- "yes" --> D["Roll weapon damage,<br/>add item and character bonuses"]
+  D --> C["Critical strike?<br/>Double it"]
+  C --> W["Adjust for weapon<br/>against monster class"]
+  W --> R["Take it from<br/>the monster's life"]
+```
+
 1. **Chance to hit.** The player's to-hit is level + dexterity ÷ 2 + the items' to-hit bonus + the class's `baseMeleeToHit` (`GetMeleeToHit` in `Source/player.h`). The monster's armour class is subtracted, and the result is clamped between 5 and 95 per cent. A petrified monster is always hit.
 2. **Damage.** A value is rolled between the player's minimum and maximum weapon damage. The items' percentage bonus and flat bonus are added, then the character's own damage bonus.
 3. **Critical strike.** A class with the `CriticalStrike` flag, the Warrior and Barbarian, doubles the damage with a chance in 100 equal to its level.

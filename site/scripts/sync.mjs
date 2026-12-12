@@ -62,6 +62,19 @@ export function rewriteTarget(target, from) {
   return `${GITHUB}/${kind}/${BRANCH}/${rel}${anchor}`;
 }
 
+const escapeHtml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+/**
+ * Turns each ```mermaid fence into a <pre class="mermaid"> block, which src/components/Footer.astro
+ * draws in the browser. Blank lines are dropped, because they would end the HTML block in Markdown.
+ */
+export function mermaidToHtml(body) {
+  return body.replace(/^```mermaid\n([\s\S]*?)^```[ \t]*$/gm, (_, src) => {
+    const lines = src.split('\n').filter((l) => l.trim() !== '');
+    return `<figure class="dx-diagram"><pre class="mermaid">${escapeHtml(lines.join('\n'))}</pre></figure>`;
+  });
+}
+
 /** Converts a shard to a Starlight page: front matter from the heading, links rewritten. */
 export function convert(text, from, order) {
   const lines = text.replace(/\r\n/g, '\n').split('\n');
@@ -78,6 +91,7 @@ export function convert(text, from, order) {
       return line.replace(/(!?\[[^\]]*\]\()([^)\s]+)(\))/g, (_, a, t, b) => a + rewriteTarget(t, from) + b);
     })
     .join('\n');
+  body = mermaidToHtml(body);
   const fm = ['---', `title: ${JSON.stringify(title.replace(/`/g, ''))}`];
   fm.push(`editUrl: ${JSON.stringify(`${GITHUB}/edit/${BRANCH}/${relative(repo, from).split('\\').join('/')}`)}`);
   if (order !== undefined) fm.push('sidebar:', `  order: ${order}`);

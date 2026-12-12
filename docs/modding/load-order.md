@@ -10,6 +10,17 @@ Mods load in the order of the `[Mods]` section of `diablo.ini`, which is the ord
 4. The game reloads its sounds and data tables, so mods' tables and Lua additions take effect.
 5. The `LoadModsComplete` event fires.
 
+Which copy of a file the game uses, when more than one place has it:
+
+```mermaid
+flowchart TD
+  A["The game asks for a file"] --> L{"In a mod folder?"}
+  L -- "yes" --> L1["The earliest mod<br/>in the list wins"]
+  L -- "no" --> R{"In a mod archive?"}
+  R -- "yes" --> R1["The latest mod<br/>in the list wins"]
+  R -- "no" --> G["The game's own files"]
+```
+
 ## Multiplayer
 
 A release build refuses to open a multiplayer game while any loose file overrides a Lua script (`.lua`), a [data table](../glossary/data-table.md) (`.tsv`) or level data (`.sol`), whether in a mod folder or loose in the data folder. Every folder mod has an `init.lua`, so a mod meant for multiplayer must be packed as an archive. Debug builds skip this check.

@@ -6,6 +6,17 @@ An item's base type is a row of `assets/txtdata/items/itemdat.tsv`: its class, w
 
 Every item is generated from a seed, and the code can regenerate it from three values: its base type, its seed (`_iSeed`) and its creation info (`_iCreateInfo`), which packs the item level with flags saying where it came from, such as a monster, a shop or a pre-generated drop (the `CF_` flags in `Source/items.h`). `SetupAllItems` in `Source/items.cpp` seeds the random generator with `_iSeed`, then rolls the item:
 
+```mermaid
+flowchart TD
+  S["Seed, base type,<br/>item level"] --> A["GetItemAttrs:<br/>the base type's values"]
+  A --> U{"CheckUnique:<br/>a unique?"}
+  U -- "yes" --> Q["GetUniqueItem"]
+  U -- "no" --> B["GetItemBonus:<br/>prefix, suffix or both"]
+  B --> R["Roll durability"]
+  Q --> Done["The item"]
+  R --> Done
+```
+
 1. `GetItemAttrs` fills in the base type's values.
 2. For an item that can be magic, `CheckUnique` may make it a unique item. Otherwise `GetItemBonus` may give it a prefix, a suffix or both, chosen from affixes whose level is at most the item level and which fit the item type.
 3. Durability is rolled for anything but a unique.

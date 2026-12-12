@@ -2,6 +2,18 @@
 
 These docs are written as small Markdown files, called shards, and kept with [Merlon Docs](https://github.com/Merlon-Docs/merlon). The shards are the source. The [docs site](https://betsalel-williamson.github.io/DevilutionX/) is built from them, and nothing in it is edited by hand.
 
+```mermaid
+flowchart TD
+  Code["The code: options and<br/>Lua modules"] --> Gen["generate-reference.mjs"]
+  Gen --> Shards["Shards in docs/"]
+  Writers["People and agents"] --> Shards
+  Shards --> Check["merlon check:<br/>links and structure"]
+  Shards --> Compile["merlon compile:<br/>one file per guide"]
+  Shards --> Sync["sync.mjs"]
+  Sync --> Astro["Astro Starlight build"]
+  Astro --> Pages["GitHub Pages"]
+```
+
 ## Where the shards are
 
 | Folder | Guide | Readers |
