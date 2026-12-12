@@ -41,6 +41,13 @@ npm run docs:generate
 
 The check below fails when a generated page is out of date, so a change to an option or a Lua function needs its page regenerated in the same pull request.
 
+## How the site shows code and diagrams
+
+[`site/scripts/sync.mjs`](../../site/scripts/sync.mjs) copies the shards into the site, and on the way:
+
+- Turns a code name or a repository path written as inline code, such as `PlrHitMonst` or `Source/player.cpp`, into a link to that line or file on GitHub, at the commit the site is built from. Hovering over it, or tapping it on a phone, shows its declaration and the comment above it in the code. [`site/scripts/code-index.mjs`](../../site/scripts/code-index.mjs) finds the names, and [`site/scripts/code-links.mjs`](../../site/scripts/code-links.mjs) says which ones link and why. The player and features guides link paths only.
+- Turns each `mermaid` code block into a diagram, drawn in the browser. Keep a diagram top to bottom (`flowchart TD`), at about eight boxes or fewer, with short labels broken by `<br/>`, so it stays readable on a phone.
+
 ## Changing the docs
 
 1. Edit the shard. Use `/merlon-docs` when an agent does the work; the skill is installed in `.claude/skills/merlon-docs/`.

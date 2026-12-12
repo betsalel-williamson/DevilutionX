@@ -331,3 +331,56 @@ mobile-starlight-toc a {
   max-width: 100%;
   height: auto;
 }
+
+/* Code names and paths that link to the code (scripts/code-links.mjs): a dotted gold underline. */
+.sl-markdown-content a.dx-sym {
+  text-decoration: underline dotted var(--dx-gold-dim);
+  text-underline-offset: 0.2em;
+  /* One tap shows the card on a touch screen; don't wait for a double-tap zoom. */
+  touch-action: manipulation;
+}
+.sl-markdown-content a.dx-sym code {
+  color: var(--sl-color-accent-high);
+}
+
+/* The hover card (src/components/code-hints.js). */
+.dx-hint {
+  position: fixed;
+  z-index: 100;
+  max-width: min(34rem, calc(100vw - 16px));
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.65rem 0.8rem;
+  background: var(--sl-color-gray-6);
+  color: var(--sl-color-gray-2);
+  border: 1px solid var(--dx-gold-dim);
+  border-top: 2px solid var(--dx-blood-bright);
+  border-radius: 0.25rem;
+  box-shadow: var(--sl-shadow-md);
+  font-size: var(--sl-text-sm);
+  line-height: 1.45;
+}
+.dx-hint[hidden] {
+  display: none;
+}
+.dx-hint-kind {
+  font-family: var(--dx-font-display);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dx-gold);
+}
+.dx-hint code {
+  font-family: var(--sl-font-mono);
+  font-size: 0.92em;
+  color: var(--sl-color-white);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: none;
+  padding: 0;
+}
+.dx-hint-where {
+  font-size: 0.9em;
+  color: var(--sl-color-accent-high);
+}

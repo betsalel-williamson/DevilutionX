@@ -70,12 +70,12 @@
       },
       "now": {
         "files": 56,
-        "words": 14912,
+        "words": 15047,
         "tokens": {
-          "o200k": 28445,
-          "llama3": 28427,
-          "gemma3": 30910,
-          "claude": 31573
+          "o200k": 28663,
+          "llama3": 28644,
+          "gemma3": 31150,
+          "claude": 31828
         }
       }
     },
@@ -142,12 +142,12 @@
       },
       "now": {
         "files": 5,
-        "words": 3048,
+        "words": 3066,
         "tokens": {
-          "o200k": 6344,
-          "llama3": 6311,
-          "gemma3": 7740,
-          "claude": 6752
+          "o200k": 6426,
+          "llama3": 6394,
+          "gemma3": 7840,
+          "claude": 6836
         }
       }
     }
@@ -165,12 +165,12 @@
     },
     "now": {
       "files": 164,
-      "words": 41511,
+      "words": 41664,
       "tokens": {
-        "o200k": 73154,
-        "llama3": 73075,
-        "gemma3": 80021,
-        "claude": 80453
+        "o200k": 73454,
+        "llama3": 73375,
+        "gemma3": 80361,
+        "claude": 80792
       }
     }
   },
@@ -187,7 +187,7 @@
   "shards": {
     "count": 164,
     "median_tokens": 333,
-    "max_tokens": 2759,
+    "max_tokens": 2841,
     "old_median_tokens": 506,
     "old_max_tokens": 6531
   },
@@ -310,9 +310,9 @@
         "p25": 159,
         "median": 334,
         "p75": 628,
-        "p90": 934,
-        "max": 2759,
-        "sum": 73154
+        "p90": 938,
+        "max": 2841,
+        "sum": 73454
       }
     },
     "llama3": {
@@ -330,9 +330,9 @@
         "p25": 158,
         "median": 334,
         "p75": 623,
-        "p90": 936,
-        "max": 2747,
-        "sum": 73075
+        "p90": 938,
+        "max": 2830,
+        "sum": 73375
       }
     },
     "gemma3": {
@@ -350,9 +350,9 @@
         "p25": 176,
         "median": 368,
         "p75": 688,
-        "p90": 1016,
-        "max": 3448,
-        "sum": 80021
+        "p90": 1043,
+        "max": 3548,
+        "sum": 80361
       }
     },
     "claude": {
@@ -370,21 +370,21 @@
         "p25": 180,
         "median": 368,
         "p75": 681,
-        "p90": 1021,
-        "max": 2808,
-        "sum": 80453
+        "p90": 1046,
+        "max": 2893,
+        "sum": 80792
       }
     }
   },
   "compiled": [
     {
       "file": "docs/_build/appendix.md",
-      "words": 3114,
+      "words": 3132,
       "tokens": {
-        "o200k": 6519,
-        "llama3": 6485,
-        "gemma3": 7920,
-        "claude": 6961
+        "o200k": 6601,
+        "llama3": 6568,
+        "gemma3": 8020,
+        "claude": 7045
       }
     },
     {
@@ -399,12 +399,12 @@
     },
     {
       "file": "docs/_build/developer.md",
-      "words": 16347,
+      "words": 16482,
       "tokens": {
-        "o200k": 31717,
-        "llama3": 31707,
-        "gemma3": 34438,
-        "claude": 35300
+        "o200k": 31935,
+        "llama3": 31924,
+        "gemma3": 34678,
+        "claude": 35555
       }
     },
     {
@@ -419,12 +419,12 @@
     },
     {
       "file": "docs/_build/guides.md",
-      "words": 44415,
+      "words": 44568,
       "tokens": {
-        "o200k": 80658,
-        "llama3": 80574,
-        "gemma3": 88186,
-        "claude": 89073
+        "o200k": 80958,
+        "llama3": 80874,
+        "gemma3": 88526,
+        "claude": 89412
       }
     },
     {
@@ -574,6 +574,23 @@
         "gemma3": 3521,
         "claude": 2854
       }
+    },
+    {
+      "commit": "3a2a6a26a6dd9d93452e3551a53f7cedf72285f8",
+      "subject": "Draw the code's layers and flows as Mermaid diagrams",
+      "files": 17,
+      "touched": {
+        "o200k": 14813,
+        "llama3": 14857,
+        "gemma3": 16513,
+        "claude": 15730
+      },
+      "added": {
+        "o200k": 2626,
+        "llama3": 2629,
+        "gemma3": 3017,
+        "claude": 2659
+      }
     }
   ],
   "edit": {
@@ -615,6 +632,6 @@
     "inputAll": 127205013,
     "cacheReadShare": 0.9928,
     "shards": 164,
-    "wordsNow": 41511
+    "wordsNow": 41664
   }
 }

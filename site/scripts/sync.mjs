@@ -3,10 +3,14 @@
 // except index.mdx and credits.md is edited by hand.
 //
 // For each shard it takes the title from the `#` heading, rewrites links between shards to site
-// URLs, and rewrites links to other repository files to GitHub. Usage (in site/): node scripts/sync.mjs
+// URLs, rewrites links to other repository files to GitHub, and links code names and paths in
+// inline code to the code (code-links.mjs). Usage (in site/): node scripts/sync.mjs
 import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, statSync, copyFileSync, existsSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
+import { buildIndex } from './code-index.mjs';
+import { linkCode } from './code-links.mjs';
 
 const site = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const repo = resolve(site, '..');
@@ -76,7 +80,7 @@ export function mermaidToHtml(body) {
 }
 
 /** Converts a shard to a Starlight page: front matter from the heading, links rewritten. */
-export function convert(text, from, order) {
+export function convert(text, from, order, codeLinks) {
   const lines = text.replace(/\r\n/g, '\n').split('\n');
   const h1 = lines.findIndex((l) => /^# /.test(l));
   const title = h1 >= 0 ? lines[h1].slice(2).trim() : 'Untitled';
@@ -91,6 +95,9 @@ export function convert(text, from, order) {
       return line.replace(/(!?\[[^\]]*\]\()([^)\s]+)(\))/g, (_, a, t, b) => a + rewriteTarget(t, from) + b);
     })
     .join('\n');
+  // Player and features pages link paths only (code-links.mjs says why).
+  const where = relative(docs, from).split('\\').join('/');
+  if (codeLinks) body = linkCode(body, { ...codeLinks, names: !/^(client|features)\//.test(where) });
   body = mermaidToHtml(body);
   const fm = ['---', `title: ${JSON.stringify(title.replace(/`/g, ''))}`];
   fm.push(`editUrl: ${JSON.stringify(`${GITHUB}/edit/${BRANCH}/${relative(repo, from).split('\\').join('/')}`)}`);
@@ -131,6 +138,9 @@ function main() {
       order.set(f, 0);
     }
   }
+  // Code names and paths in inline code link to this commit's code, with hover cards.
+  const sha = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: repo }).toString().trim();
+  const codeLinks = { index: buildIndex(repo), repo, github: GITHUB, sha };
   let pages = 0;
   for (const g of GUIDES) {
     for (const f of walk(join(docs, g.dir))) {
@@ -138,7 +148,7 @@ function main() {
       const out = join(content, g.url, rel);
       mkdirSync(dirname(out), { recursive: true });
       if (f.endsWith('.md')) {
-        writeFileSync(out, convert(readFileSync(f, 'utf8'), f, order.get(f)).text);
+        writeFileSync(out, convert(readFileSync(f, 'utf8'), f, order.get(f), codeLinks).text);
         pages++;
       } else if (!f.endsWith('.csv')) copyFileSync(f, out);
     }

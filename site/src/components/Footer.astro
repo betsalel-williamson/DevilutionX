@@ -1,11 +1,14 @@
 ---
-// Starlight's footer, plus the script that draws Mermaid diagrams (plugins/remark-mermaid.mjs).
+// Starlight's footer, plus the scripts for code hover cards (code-hints.js) and for drawing
+// Mermaid diagrams (scripts/sync.mjs turns mermaid fences into <pre class="mermaid"> blocks).
 import Default from '@astrojs/starlight/components/Footer.astro';
 ---
 
 <Default><slot /></Default>
 
 <script>
+  import './code-hints.js';
+
   const blocks = [...document.querySelectorAll<HTMLElement>('pre.mermaid')];
   if (blocks.length) {
     for (const b of blocks) b.dataset.source = b.textContent ?? '';
