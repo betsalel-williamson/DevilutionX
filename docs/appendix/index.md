@@ -1,6 +1,6 @@
 # Work log
 
-This edition of the DevilutionX documentation is built from the docs that the [Diasurgical](https://github.com/diasurgical) contributors wrote for [DevilutionX](https://github.com/diasurgical/devilutionX), rewritten and extended with [Merlon Docs](https://github.com/Merlon-Docs/merlon). This appendix records the work: what changed, which mistakes in the old docs it fixed, and what it cost.
+This edition of the DevilutionX documentation is built from the docs that the [Diasurgical](https://github.com/diasurgical) contributors wrote for [DevilutionX](https://github.com/diasurgical/devilutionX), rewritten and extended with [Merlon Docs](https://merlon-docs.github.io/merlon/). This appendix records the work: what changed, which mistakes in the old docs it fixed, and what it cost.
 
 ## Contents
 

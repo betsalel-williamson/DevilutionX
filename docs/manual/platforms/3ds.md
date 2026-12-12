@@ -1,6 +1,6 @@
 # DevilutionX (Diablo 1) for Nintendo 3DS
 
-> **Ready to archive after review.** This page has moved to [nintendo-3ds.md](../../client/platforms/nintendo-3ds.md) in the [Merlon Docs](https://github.com/Merlon-Docs/merlon) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
+> **Ready to archive after review.** This page has moved to [nintendo-3ds.md](../../client/platforms/nintendo-3ds.md) in the [Merlon Docs](https://merlon-docs.github.io/merlon/) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
 
 ## Installation
 

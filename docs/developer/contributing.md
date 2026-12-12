@@ -1,6 +1,6 @@
 # Contributing
 
-DevilutionX welcomes code, translations, testing and documentation. The project talks on its [Discord server](https://discord.gg/devilutionx-518540764754608128) and tracks work in [GitHub issues](https://github.com/diasurgical/devilutionX/issues). This repository is a fork whose documentation is kept with [Merlon Docs](https://github.com/Merlon-Docs/merlon); the game itself is developed upstream at [diasurgical/devilutionX](https://github.com/diasurgical/devilutionX).
+DevilutionX welcomes code, translations, testing and documentation. The project talks on its [Discord server](https://discord.gg/devilutionx-518540764754608128) and tracks work in [GitHub issues](https://github.com/diasurgical/devilutionX/issues). This repository is a fork whose documentation is kept with [Merlon Docs](https://merlon-docs.github.io/merlon/); the game itself is developed upstream at [diasurgical/devilutionX](https://github.com/diasurgical/devilutionX).
 
 ## Making a change
 

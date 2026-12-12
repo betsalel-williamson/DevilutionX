@@ -14,7 +14,7 @@ The repository's top level:
 | `Packaging/` | Packaging scripts and files for each platform and store |
 | `android-project/`, `uwp-project/` | The Android and Xbox (UWP) app projects |
 | `tools/` | Developer scripts: benchmarks, translation helpers, the source-release builder, debugger helpers |
-| `docs/` | These docs, as Merlon Docs shards, and the changelog |
+| `docs/` | These docs, as [Merlon Docs](https://merlon-docs.github.io/merlon/) shards, and the changelog |
 | `site/` | The docs site, built with Astro from `docs/` |
 
 ## Inside Source/

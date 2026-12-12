@@ -1,6 +1,6 @@
 # Documentation
 
-These docs are written as small Markdown files, called shards, and kept with [Merlon Docs](https://github.com/Merlon-Docs/merlon). The shards are the source. The [docs site](https://betsalel-williamson.github.io/DevilutionX/) is built from them, and nothing in it is edited by hand.
+These docs are written as small Markdown files, called shards, and kept with [Merlon Docs](https://merlon-docs.github.io/merlon/). The shards are the source. The [docs site](https://betsalel-williamson.github.io/DevilutionX/) is built from them, and nothing in it is edited by hand.
 
 ```mermaid
 flowchart TD

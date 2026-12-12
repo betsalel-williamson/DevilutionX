@@ -355,7 +355,7 @@ tc = [
     "",
     "## Reading",
     "",
-    "A Merlon Docs shard holds one subject, and a reader or an agent loads the shards it needs. The compiled guides join the shards for people who want a whole guide in one file. Tokens to load each:",
+    "A [Merlon Docs](https://merlon-docs.github.io/merlon/) shard holds one subject, and a reader or an agent loads the shards it needs. The compiled guides join the shards for people who want a whole guide in one file. Tokens to load each:",
     "",
     f"| What is loaded | {head} |",
     f"| --- | {sep} |",

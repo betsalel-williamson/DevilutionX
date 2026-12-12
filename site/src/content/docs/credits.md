@@ -12,7 +12,7 @@ description: Who made DevilutionX and its documentation, and the fonts, tools an
 
 ## This edition
 
-This site is an unofficial edition of the DevilutionX docs, rewritten and edited by [betsalel-williamson](https://github.com/betsalel-williamson) with [Merlon Docs](https://github.com/Merlon-Docs/merlon) and an AI agent, and checked against the code. Its source is the [`docs/` folder of the fork](https://github.com/betsalel-williamson/DevilutionX/tree/master/docs). The [work log](/DevilutionX/work-log/) records what changed and why.
+This site is an unofficial edition of the DevilutionX docs, rewritten and edited by [betsalel-williamson](https://github.com/betsalel-williamson) with [Merlon Docs](https://merlon-docs.github.io/merlon/) and an AI agent, and checked against the code. Its source is the [`docs/` folder of the fork](https://github.com/betsalel-williamson/DevilutionX/tree/master/docs). The [work log](/DevilutionX/work-log/) records what changed and why.
 
 ## License
 

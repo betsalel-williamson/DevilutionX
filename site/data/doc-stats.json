@@ -72,10 +72,10 @@
         "files": 56,
         "words": 15047,
         "tokens": {
-          "o200k": 28663,
-          "llama3": 28644,
-          "gemma3": 31150,
-          "claude": 31828
+          "o200k": 28677,
+          "llama3": 28658,
+          "gemma3": 31167,
+          "claude": 31846
         }
       }
     },
@@ -142,12 +142,12 @@
       },
       "now": {
         "files": 5,
-        "words": 3066,
+        "words": 3089,
         "tokens": {
-          "o200k": 6426,
-          "llama3": 6394,
-          "gemma3": 7840,
-          "claude": 6836
+          "o200k": 6521,
+          "llama3": 6489,
+          "gemma3": 7954,
+          "claude": 6937
         }
       }
     }
@@ -165,12 +165,12 @@
     },
     "now": {
       "files": 164,
-      "words": 41664,
+      "words": 41687,
       "tokens": {
-        "o200k": 73454,
-        "llama3": 73375,
-        "gemma3": 80361,
-        "claude": 80792
+        "o200k": 73563,
+        "llama3": 73484,
+        "gemma3": 80492,
+        "claude": 80911
       }
     }
   },
@@ -187,7 +187,7 @@
   "shards": {
     "count": 164,
     "median_tokens": 333,
-    "max_tokens": 2841,
+    "max_tokens": 2936,
     "old_median_tokens": 506,
     "old_max_tokens": 6531
   },
@@ -311,8 +311,8 @@
         "median": 334,
         "p75": 628,
         "p90": 938,
-        "max": 2841,
-        "sum": 73454
+        "max": 2936,
+        "sum": 73563
       }
     },
     "llama3": {
@@ -331,8 +331,8 @@
         "median": 334,
         "p75": 623,
         "p90": 938,
-        "max": 2830,
-        "sum": 73375
+        "max": 2925,
+        "sum": 73484
       }
     },
     "gemma3": {
@@ -351,8 +351,8 @@
         "median": 368,
         "p75": 688,
         "p90": 1043,
-        "max": 3548,
-        "sum": 80361
+        "max": 3662,
+        "sum": 80492
       }
     },
     "claude": {
@@ -371,20 +371,20 @@
         "median": 368,
         "p75": 681,
         "p90": 1046,
-        "max": 2893,
-        "sum": 80792
+        "max": 2993,
+        "sum": 80911
       }
     }
   },
   "compiled": [
     {
       "file": "docs/_build/appendix.md",
-      "words": 3132,
+      "words": 3155,
       "tokens": {
-        "o200k": 6601,
-        "llama3": 6568,
-        "gemma3": 8020,
-        "claude": 7045
+        "o200k": 6696,
+        "llama3": 6663,
+        "gemma3": 8134,
+        "claude": 7146
       }
     },
     {
@@ -401,10 +401,10 @@
       "file": "docs/_build/developer.md",
       "words": 16482,
       "tokens": {
-        "o200k": 31935,
-        "llama3": 31924,
-        "gemma3": 34678,
-        "claude": 35555
+        "o200k": 31949,
+        "llama3": 31938,
+        "gemma3": 34695,
+        "claude": 35573
       }
     },
     {
@@ -419,12 +419,12 @@
     },
     {
       "file": "docs/_build/guides.md",
-      "words": 44568,
+      "words": 44591,
       "tokens": {
-        "o200k": 80958,
-        "llama3": 80874,
-        "gemma3": 88526,
-        "claude": 89412
+        "o200k": 81067,
+        "llama3": 80983,
+        "gemma3": 88657,
+        "claude": 89531
       }
     },
     {
@@ -591,6 +591,23 @@
         "gemma3": 3017,
         "claude": 2659
       }
+    },
+    {
+      "commit": "0ce528c6fc4935c9a4b6020dee9b94f053ad7e9a",
+      "subject": "Link code names and paths in the docs to the code, with hover cards",
+      "files": 3,
+      "touched": {
+        "o200k": 4823,
+        "llama3": 4809,
+        "gemma3": 5813,
+        "claude": 5033
+      },
+      "added": {
+        "o200k": 809,
+        "llama3": 806,
+        "gemma3": 1027,
+        "claude": 802
+      }
     }
   ],
   "edit": {
@@ -632,6 +649,6 @@
     "inputAll": 127205013,
     "cacheReadShare": 0.9928,
     "shards": 164,
-    "wordsNow": 41664
+    "wordsNow": 41687
   }
 }

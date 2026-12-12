@@ -6,20 +6,20 @@ What these docs cost a language model to read and to write, measured in four tok
 
 ## Reading
 
-A Merlon Docs shard holds one subject, and a reader or an agent loads the shards it needs. The compiled guides join the shards for people who want a whole guide in one file. Tokens to load each:
+A [Merlon Docs](https://merlon-docs.github.io/merlon/) shard holds one subject, and a reader or an agent loads the shards it needs. The compiled guides join the shards for people who want a whole guide in one file. Tokens to load each:
 
 | What is loaded | o200k | Llama 3 | Gemma 3 | Claude (legacy) |
 | --- | --- | --- | --- | --- |
 | The median shard | 334 | 334 | 368 | 368 |
 | The 90th-percentile shard | 938 | 938 | 1,043 | 1,046 |
-| The largest shard | 2,841 | 2,830 | 3,548 | 2,893 |
-| Compiled `docs/_build/appendix.md` | 6,601 | 6,568 | 8,020 | 7,045 |
+| The largest shard | 2,936 | 2,925 | 3,662 | 2,993 |
+| Compiled `docs/_build/appendix.md` | 6,696 | 6,663 | 8,134 | 7,146 |
 | Compiled `docs/_build/client.md` | 23,577 | 23,553 | 25,642 | 26,105 |
-| Compiled `docs/_build/developer.md` | 31,935 | 31,924 | 34,678 | 35,555 |
+| Compiled `docs/_build/developer.md` | 31,949 | 31,938 | 34,695 | 35,573 |
 | Compiled `docs/_build/features.md` | 5,389 | 5,419 | 5,689 | 5,921 |
-| Compiled `docs/_build/guides.md` | 80,958 | 80,874 | 88,526 | 89,412 |
+| Compiled `docs/_build/guides.md` | 81,067 | 80,983 | 88,657 | 89,531 |
 | Compiled `docs/_build/modding.md` | 13,272 | 13,226 | 14,317 | 14,606 |
-| Every shard | 73,454 | 73,375 | 80,361 | 80,792 |
+| Every shard | 73,563 | 73,484 | 80,492 | 80,911 |
 | The median file of the old docs | 506 | 505 | 578 | 599 |
 | The largest file of the old docs | 6,531 | 6,504 | 7,172 | 7,407 |
 | Every file of the old docs | 21,286 | 21,213 | 23,850 | 24,342 |
@@ -33,13 +33,13 @@ The spread of file sizes, in tokens. Lower is cheaper to load for one question.
 | Tokenizer | Docs | Files | Min | 25th | Median | 75th | 90th | Max |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | o200k | old | 22 | 50 | 332 | 506 | 607 | 2,165 | 6,531 |
-| o200k | shards | 164 | 51 | 159 | 334 | 628 | 938 | 2,841 |
+| o200k | shards | 164 | 51 | 159 | 334 | 628 | 938 | 2,936 |
 | Llama 3 | old | 22 | 52 | 328 | 505 | 604 | 2,169 | 6,504 |
-| Llama 3 | shards | 164 | 49 | 158 | 334 | 623 | 938 | 2,830 |
+| Llama 3 | shards | 164 | 49 | 158 | 334 | 623 | 938 | 2,925 |
 | Gemma 3 | old | 22 | 53 | 357 | 578 | 688 | 2,533 | 7,172 |
-| Gemma 3 | shards | 164 | 55 | 176 | 368 | 688 | 1,043 | 3,548 |
+| Gemma 3 | shards | 164 | 55 | 176 | 368 | 688 | 1,043 | 3,662 |
 | Claude (legacy) | old | 22 | 58 | 377 | 599 | 687 | 2,595 | 7,407 |
-| Claude (legacy) | shards | 164 | 58 | 180 | 368 | 681 | 1,046 | 2,893 |
+| Claude (legacy) | shards | 164 | 58 | 180 | 368 | 681 | 1,046 | 2,993 |
 
 ### One question, every tokenizer
 
@@ -62,7 +62,7 @@ To change one subject, an agent reads the file that holds it and writes the chan
 
 ### This edition's own commits
 
-What each commit on this branch that changed shards touched, in o200k tokens. *Touched* is the size of the shard files it changed, which an agent reads before editing. *Added* is the text the commit added, which is the least an agent writes. 9 commits changed shards.
+What each commit on this branch that changed shards touched, in o200k tokens. *Touched* is the size of the shard files it changed, which an agent reads before editing. *Added* is the text the commit added, which is the least an agent writes. 10 commits changed shards.
 
 | Commit | Files | Touched | Added |
 | --- | --- | --- | --- |
@@ -75,6 +75,7 @@ What each commit on this branch that changed shards touched, in o200k tokens. *T
 | [`0bd9a84`](https://github.com/betsalel-williamson/DevilutionX/commit/0bd9a842b2fe551a77cfcc13168d13f69683a8b1) Explain how the game works, for newcomers, contributors and players | 19 | 11,097 | 9,346 |
 | [`5bb22c4`](https://github.com/betsalel-williamson/DevilutionX/commit/5bb22c4f1c0846761b54b8f0749b12970ead10e0) Give technical readers the docs' read and write costs in detail | 3 | 4,179 | 2,815 |
 | [`3a2a6a2`](https://github.com/betsalel-williamson/DevilutionX/commit/3a2a6a26a6dd9d93452e3551a53f7cedf72285f8) Draw the code's layers and flows as Mermaid diagrams | 17 | 14,813 | 2,626 |
+| [`0ce528c`](https://github.com/betsalel-williamson/DevilutionX/commit/0ce528c6fc4935c9a4b6020dee9b94f053ad7e9a) Link code names and paths in the docs to the code, with hover cards | 3 | 4,823 | 809 |
 
 Moved files count only for the lines that changed in them. Where a commit touched far more than it added, it changed a few lines in many shards, such as a link or a status line, and every one of those edits stayed inside the shard that held its subject.
 

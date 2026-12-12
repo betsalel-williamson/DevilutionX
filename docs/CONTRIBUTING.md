@@ -1,6 +1,6 @@
 # DevilutionX Contribution Guide
 
-> **Ready to archive after review.** This page has moved to [contributing.md](developer/contributing.md) in the [Merlon Docs](https://github.com/Merlon-Docs/merlon) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
+> **Ready to archive after review.** This page has moved to [contributing.md](developer/contributing.md) in the [Merlon Docs](https://merlon-docs.github.io/merlon/) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
 
 Welcome! Please review our [Contribution Guide](https://github.com/diasurgical/DevilutionX/wiki/Contributing) for more information!
 
