@@ -38,3 +38,15 @@ To add monsters, items or classes without replacing the game's tables, load your
 | Unique items | `items.addUniqueItemDataFromTsv(path, baseMappingId)` or `items.addUniqueItemData(list, baseMappingId)` | `UniqueItemDataLoaded` |
 
 [The Lua API](lua-api/index.md) gives the arguments of each call.
+
+## What the game does with the numbers
+
+A table says what the numbers are; the code decides what they do. Before you change a column, read how the game uses it:
+
+| Tables | Read |
+| --- | --- |
+| Classes | [Players and combat](../developer/game-systems/players-and-combat.md): life and mana, to-hit, block and damage |
+| Monsters | [Monsters](../developer/game-systems/monsters.md): which levels get a type, the art budget, difficulty and drops |
+| Items and affixes | [Items and shops](../developer/game-systems/items-and-shops.md): how an item is rolled from its seed, and what the shops stock |
+| Spells and missiles | [Spells and missiles](../developer/game-systems/spells-and-missiles.md): mana cost, and which missile functions a row can name |
+| Quests | [Quests](../developer/game-systems/quests.md): which quests a game gets, and on which level |

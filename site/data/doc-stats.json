@@ -45,13 +45,13 @@
         }
       },
       "now": {
-        "files": 50,
-        "words": 11039,
+        "files": 55,
+        "words": 12552,
         "tokens": {
-          "o200k": 18754,
-          "llama3": 18730,
-          "gemma3": 20295,
-          "claude": 20783
+          "o200k": 20955,
+          "llama3": 20928,
+          "gemma3": 22689,
+          "claude": 23032
         }
       }
     },
@@ -69,13 +69,13 @@
         }
       },
       "now": {
-        "files": 47,
-        "words": 9980,
+        "files": 56,
+        "words": 14122,
         "tokens": {
-          "o200k": 19962,
-          "llama3": 19907,
-          "gemma3": 21803,
-          "claude": 22537
+          "o200k": 26636,
+          "llama3": 26612,
+          "gemma3": 28958,
+          "claude": 29677
         }
       }
     },
@@ -94,12 +94,12 @@
       },
       "now": {
         "files": 21,
-        "words": 7113,
+        "words": 7240,
         "tokens": {
-          "o200k": 11295,
-          "llama3": 11258,
-          "gemma3": 12200,
-          "claude": 12384
+          "o200k": 11506,
+          "llama3": 11469,
+          "gemma3": 12430,
+          "claude": 12626
         }
       }
     },
@@ -142,12 +142,12 @@
       },
       "now": {
         "files": 4,
-        "words": 1510,
+        "words": 1530,
         "tokens": {
-          "o200k": 3505,
-          "llama3": 3484,
-          "gemma3": 4199,
-          "claude": 3868
+          "o200k": 3540,
+          "llama3": 3519,
+          "gemma3": 4244,
+          "claude": 3896
         }
       }
     }
@@ -164,13 +164,13 @@
       }
     },
     "now": {
-      "files": 149,
-      "words": 33335,
+      "files": 163,
+      "words": 39137,
       "tokens": {
-        "o200k": 59305,
-        "llama3": 59203,
-        "gemma3": 64625,
-        "claude": 65921
+        "o200k": 68426,
+        "llama3": 68352,
+        "gemma3": 74449,
+        "claude": 75580
       }
     }
   },
@@ -185,8 +185,8 @@
     }
   },
   "shards": {
-    "count": 149,
-    "median_tokens": 306,
+    "count": 163,
+    "median_tokens": 327,
     "max_tokens": 2196,
     "old_median_tokens": 506,
     "old_max_tokens": 6531

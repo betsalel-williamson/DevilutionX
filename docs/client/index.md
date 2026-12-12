@@ -12,4 +12,5 @@ How to install DevilutionX, set it up and play it, on every system it runs on. T
 - [Settings](settings/index.md)
 - [Command-line options](command-line.md)
 - [Playing multiplayer](multiplayer.md)
+- [How the game plays](how-the-game-plays/index.md)
 - [Troubleshooting](troubleshooting.md)

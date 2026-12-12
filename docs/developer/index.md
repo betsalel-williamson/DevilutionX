@@ -4,10 +4,20 @@ How the DevilutionX code is laid out, how to build and test it, and how to chang
 
 ## Contents
 
+### Start here
+
+- [Getting up to speed](getting-up-to-speed.md)
 - [Contributing](contributing.md)
 - [Project background](project-background.md)
+
+### Understand the code
+
 - [Source layout](source-layout.md)
 - [Architecture](architecture/index.md)
+- [How the game works](game-systems/index.md)
+
+### Build, test and change it
+
 - [Building](building/index.md)
 - [Testing](testing.md)
 - [Debugging](debugging.md)
