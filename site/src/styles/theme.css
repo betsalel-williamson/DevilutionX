@@ -14,9 +14,36 @@
   --sl-font: 'EB Garamond', Garamond, 'Times New Roman', serif;
   --sl-font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
   --dx-font-display: 'Cinzel', 'Trajan Pro', Georgia, serif;
-  --sl-text-base: 1.125rem;
-  --sl-text-body: 1.125rem;
-  --sl-line-height: 1.6;
+  /* EB Garamond has a small x-height, so the text runs larger and heavier than Starlight's default. */
+  --sl-text-base: 1.25rem;
+  --sl-text-body: 1.25rem;
+  --sl-text-xs: 0.95rem;
+  --sl-text-sm: 1.0625rem;
+  --sl-line-height: 1.65;
+  --dx-text-weight: 500;
+}
+
+/* Starlight leaves the body at the browser's 16px, so set the text size here. */
+body {
+  font-size: var(--sl-text-body);
+}
+body,
+.sl-markdown-content {
+  font-weight: var(--dx-text-weight);
+}
+.sl-markdown-content :is(strong, b, th) {
+  font-weight: 700;
+}
+/* The sidebar and table of contents read at the body weight too. */
+nav.sidebar a,
+starlight-toc a,
+mobile-starlight-toc a {
+  font-weight: var(--dx-text-weight);
+}
+code,
+pre,
+kbd {
+  font-weight: 500;
 }
 
 /* Dark: the default. */
@@ -27,7 +54,7 @@
   --sl-color-accent-high: var(--dx-gold);
   --sl-color-white: #f4ead2;
   --sl-color-gray-1: #e6d8b8;
-  --sl-color-gray-2: #c4b391;
+  --sl-color-gray-2: #dccca8;
   --sl-color-gray-3: #8f7f66;
   --sl-color-gray-4: #574a3b;
   --sl-color-gray-5: #2e241c;
@@ -113,11 +140,11 @@ h1#_top,
   font-size: 0.85em;
 }
 .sl-markdown-content table {
-  font-size: 0.95rem;
+  font-size: 1.0625rem;
 }
 .sl-markdown-content th {
   font-family: var(--dx-font-display);
-  font-size: 0.85rem;
+  font-size: 0.95rem;
   letter-spacing: 0.04em;
   background: var(--sl-color-gray-6);
 }
@@ -181,7 +208,7 @@ h1#_top,
   line-height: 1.1;
 }
 .dx-stat .label {
-  font-size: 0.95rem;
+  font-size: 1.0625rem;
   color: var(--sl-color-gray-2);
 }
 .dx-bars {
@@ -194,7 +221,7 @@ h1#_top,
   grid-template-columns: 7rem 1fr 6rem;
   align-items: center;
   gap: 0.6rem;
-  font-size: 0.95rem;
+  font-size: 1.0625rem;
 }
 .dx-bar .track {
   height: 0.8rem;
@@ -212,10 +239,10 @@ h1#_top,
 .dx-bar .num {
   text-align: end;
   font-family: var(--sl-font-mono);
-  font-size: 0.85rem;
+  font-size: 0.95rem;
 }
 .dx-notice {
-  font-size: 0.95rem;
+  font-size: 1.0625rem;
   color: var(--sl-color-gray-2);
   border-top: 1px solid var(--sl-color-hairline-light);
   padding-top: 1rem;
@@ -230,7 +257,7 @@ h1#_top,
 
 /* Wide reference tables: keep keys on one line and the text compact. */
 .sl-markdown-content table {
-  font-size: 0.9rem;
+  font-size: 1rem;
   line-height: 1.4;
 }
 .sl-markdown-content :is(td, th) {
@@ -248,4 +275,10 @@ h1#_top,
 .sidebar-content ul ul .group-label .large {
   font-size: var(--sl-text-sm);
   font-weight: 600;
+}
+
+/* The table of contents in the body size, so it reads as easily as the page. */
+starlight-toc a,
+mobile-starlight-toc a {
+  font-size: var(--sl-text-sm);
 }
