@@ -4,4 +4,12 @@
 
 Mistakes found in the old DevilutionX docs, and how each was checked. [The work log](index.md) explains the columns. A row with `open` was found but not yet fixed; a row with `rejected` was checked and turned out not to be an error.
 
-No rows yet.
+## original-error
+
+| Where | Was | Now | Checked | Verdict |
+| --- | --- | --- | --- | --- |
+| `docs/debug.md`, Command-line parameters | `-f` and `-n` listed as debug-build parameters | `-f` and `-n` work in every build (docs/developer/debugging.md) ([b8fafc9](https://github.com/betsalel-williamson/DevilutionX/commit/b8fafc9bc7b1933943a8dcb6290fb51b3f5978db)) | Source/diablo.cpp:1172-1175: arg == "-n" and arg == "-f" are parsed outside #ifdef _DEBUG; only -i and +commands are inside it | matches, high |
+| `docs/debug.md`, In-game hotkeys | `m` and `M` print and switch the debug monster | V and Shift+V do (docs/developer/debugging.md) ([b8fafc9](https://github.com/betsalel-williamson/DevilutionX/commit/b8fafc9bc7b1933943a8dcb6290fb51b3f5978db)) | Source/diablo.cpp:615-620: case SDLK_V: Shift calls NextDebugMonster(), else GetDebugMonster() | matches, high |
+| `docs/debug.md`, Debug commands | Debug commands are typed into the chat | They run in the Lua console (docs/developer/debugging.md) ([b8fafc9](https://github.com/betsalel-williamson/DevilutionX/commit/b8fafc9bc7b1933943a8dcb6290fb51b3f5978db)) | Source/diablo.cpp:2229-2234 and 921-926: OpenConsole on SDLK_GRAVE; +commands call RunInConsole | matches, high |
+| `docs/manual/platforms/3ds.md`, Settings | Lists Blended Transparency, Gamma Correction and FPS Limiter as 3DS settings | Those settings no longer exist; docs/client/settings/ lists the real ones ([b8fafc9](https://github.com/betsalel-williamson/DevilutionX/commit/b8fafc9bc7b1933943a8dcb6290fb51b3f5978db)) | Source/options.cpp: No option named Blended Transparency, Gamma Correction or FPS Limiter; the frame cap is Frame Rate Control (line 811) | matches, high |
+| `docs/installing.md`, Nintendo Wii | Copy the MPQ files to `deviltuionx` folder | The folder is devilutionx (docs/client/install/nintendo-wii.md) ([b8fafc9](https://github.com/betsalel-williamson/DevilutionX/commit/b8fafc9bc7b1933943a8dcb6290fb51b3f5978db)) | docs/installing.md:193: Copy the MPQ files to `deviltuionx` folder | matches, high |

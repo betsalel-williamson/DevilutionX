@@ -46,12 +46,12 @@
       },
       "now": {
         "files": 70,
-        "words": 17825,
+        "words": 17863,
         "tokens": {
-          "o200k": 29627,
-          "llama3": 29562,
-          "gemma3": 32044,
-          "claude": 32694
+          "o200k": 29673,
+          "llama3": 29608,
+          "gemma3": 32090,
+          "claude": 32747
         }
       }
     },
@@ -118,12 +118,12 @@
       },
       "now": {
         "files": 4,
-        "words": 1287,
+        "words": 1508,
         "tokens": {
-          "o200k": 2842,
-          "llama3": 2824,
-          "gemma3": 3431,
-          "claude": 3133
+          "o200k": 3501,
+          "llama3": 3480,
+          "gemma3": 4195,
+          "claude": 3864
         }
       }
     }
@@ -141,12 +141,12 @@
     },
     "now": {
       "files": 148,
-      "words": 32709,
+      "words": 32968,
       "tokens": {
-        "o200k": 58117,
-        "llama3": 58013,
-        "gemma3": 63301,
-        "claude": 64609
+        "o200k": 58822,
+        "llama3": 58715,
+        "gemma3": 64111,
+        "claude": 65393
       }
     }
   },
@@ -162,7 +162,7 @@
   },
   "shards": {
     "count": 148,
-    "median_tokens": 303,
+    "median_tokens": 307,
     "max_tokens": 2196,
     "old_median_tokens": 506,
     "old_max_tokens": 6531
@@ -265,7 +265,9 @@
     "lua_undocumented": 8
   },
   "errata": {
-    "rows": 0,
-    "by_category": {}
+    "rows": 5,
+    "by_category": {
+      "original-error": 5
+    }
   }
 }

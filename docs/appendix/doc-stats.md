@@ -9,11 +9,11 @@ How the docs compare with the docs at upstream commit [`080011e`](https://github
 | Guide | Started from | Files before | Files now | Words before | Words now | o200k tokens before | o200k tokens now | Claude tokens now |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Features | README.md | 1 | 12 | 530 | 2,684 | 2,257 | 4,003 | 4,386 |
-| Player guide | installing.md, manual/platforms/, privacy.md | 13 | 70 | 4,664 | 17,825 | 9,378 | 29,627 | 32,694 |
+| Player guide | installing.md, manual/platforms/, privacy.md | 13 | 70 | 4,664 | 17,863 | 9,378 | 29,673 | 32,747 |
 | Contributor guide | building.md, debug.md, BACKGROUND.md and the other contributor notes | 8 | 47 | 4,465 | 9,907 | 9,651 | 19,862 | 22,432 |
 | Glossary | none | 0 | 15 | 0 | 1,006 | 0 | 1,783 | 1,964 |
-| Work log | none | 0 | 4 | 0 | 1,287 | 0 | 2,842 | 3,133 |
-| **Total** |  | 22 | 148 | 9,659 | 32,709 | 21,286 | 58,117 | 64,609 |
+| Work log | none | 0 | 4 | 0 | 1,508 | 0 | 3,501 | 3,864 |
+| **Total** |  | 22 | 148 | 9,659 | 32,968 | 21,286 | 58,822 | 65,393 |
 
 Of the new pages, 23 (14,709 o200k tokens) are generated from the code, so they can't drift from it.
 
@@ -29,7 +29,7 @@ The old docs kept each subject in one long file, so a reader or an agent loaded 
 | Which Lua functions can a mod call on the player? | not documented | 551 (`docs/client/lua-api/player.md`) |
 | How do I run the tests? | not documented | 794 (`docs/developer/testing.md`) |
 
-The median page is 303 tokens now, against 506 before; the largest is 2,196, against 6,531.
+The median page is 307 tokens now, against 506 before; the largest is 2,196, against 6,531.
 
 ## Reference coverage
 
@@ -39,4 +39,4 @@ The median page is 303 tokens now, against 506 before; the largest is 2,196, aga
 
 ## Errata
 
-0 corrections to the old docs are recorded in [errata](errata.md).
+5 corrections to the old docs are recorded in [errata](errata.md): 5 original-error.
