@@ -1,0 +1,13 @@
+---
+// Starlight's head, plus preloads for the fonts the first screen uses, so text is drawn in its
+// own font from the start instead of switching from a fallback (the "flash" on a fresh load).
+import Default from '@astrojs/starlight/components/Head.astro';
+import garamond500 from '@fontsource/eb-garamond/files/eb-garamond-latin-500-normal.woff2?url';
+import garamond700 from '@fontsource/eb-garamond/files/eb-garamond-latin-700-normal.woff2?url';
+import cinzel700 from '@fontsource/cinzel/files/cinzel-latin-700-normal.woff2?url';
+---
+
+<Default><slot /></Default>
+<link rel="preload" href={garamond500} as="font" type="font/woff2" crossorigin />
+<link rel="preload" href={garamond700} as="font" type="font/woff2" crossorigin />
+<link rel="preload" href={cinzel700} as="font" type="font/woff2" crossorigin />

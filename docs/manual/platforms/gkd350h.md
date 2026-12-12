@@ -1,5 +1,7 @@
 # DevilutionX (Diablo 1) for GKD350h
 
+> **Ready to archive after review.** This page has moved to [gkd350h.md](../../client/platforms/gkd350h.md) in the [Merlon Docs](https://merlon-docs.github.io/merlon/) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
+
 ![gkd-350h-devilutionx](https://user-images.githubusercontent.com/216339/73123835-32e41080-3f8c-11ea-970c-8dd159c6e4ef.jpg)
 
 ## Installation

@@ -1,0 +1,80 @@
+name: Docs site
+
+# Checks the Merlon Docs shards under docs/, builds the Astro site in site/, and publishes it
+# to GitHub Pages from master and from the docs branch. One-time setup: Settings > Pages > Source:
+# GitHub Actions, and allow the docs branch under Settings > Environments > github-pages.
+
+on:
+  # Publishing runs only when the site's content or tooling changes.
+  push:
+    branches: [master, claude/project-thread-0ecfhv]
+    paths:
+      - 'docs/**'
+      - 'site/**'
+      - '.github/workflows/docs-site.yml'
+  # A pull request also runs when the code behind the generated pages changes, to catch stale pages.
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - 'docs/**'
+      - 'site/**'
+      - 'Source/options.*'
+      - 'Source/diablo.cpp'
+      - 'Source/lua/**'
+      - 'assets/lua/**'
+      - '.github/workflows/docs-site.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # Per event, so the skipped pull request run never cancels the push run that publishes.
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    # The working branch's push run already checks and publishes it, so its pull request run is skipped.
+    if: github.event_name != 'pull_request' || github.head_ref != 'claude/project-thread-0ecfhv'
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci
+      - name: Unit tests
+        run: npm test
+      - name: Check the docs (generated pages current, errata valid, guides compile, links resolve)
+        run: npm run docs:check
+      - name: Build the site
+        run: npm run build
+        env:
+          # Edit and source links point at the branch the site was built from.
+          DOCS_BRANCH: ${{ github.head_ref || github.ref_name }}
+      - name: Check the built site's internal links
+        run: npm run links
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: site/dist
+
+  deploy:
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/claude/project-thread-0ecfhv')
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

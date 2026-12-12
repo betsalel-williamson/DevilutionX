@@ -1,5 +1,7 @@
 # Project background
 
+> **Ready to archive after review.** This page has moved to [project-background.md](developer/project-background.md) in the [Merlon Docs](https://merlon-docs.github.io/merlon/) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
+
 To give further background, the Devilution team has primarily relied on these resources:
 
 1. The Japanese Playstation port with debug symbols contained in `DIABPSX.SYM`. (see [[1]]).

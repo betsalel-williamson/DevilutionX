@@ -1,0 +1,122 @@
+{
+  "configVersion": "1.1.0",
+  "outputDir": "_build",
+  "outputFile": "guides.md",
+  "compileOrder": [
+    "features",
+    "client",
+    "modding",
+    "developer",
+    "appendix"
+  ],
+  "guides": [
+    {
+      "name": "features",
+      "compile": {
+        "scopeRoot": "glossary",
+        "sectionsHeading": "Contents",
+        "crossGuideLinks": {
+          "ignoreGuides": [
+            "client",
+            "modding",
+            "developer",
+            "appendix"
+          ]
+        }
+      }
+    },
+    {
+      "name": "client",
+      "compile": {
+        "scopeRoot": "glossary",
+        "sectionsHeading": "Contents",
+        "crossGuideLinks": {
+          "ignoreGuides": [
+            "features",
+            "modding",
+            "developer",
+            "appendix"
+          ]
+        }
+      }
+    },
+    {
+      "name": "modding",
+      "compile": {
+        "scopeRoot": "glossary",
+        "sectionsHeading": "Contents",
+        "crossGuideLinks": {
+          "ignoreGuides": [
+            "features",
+            "client",
+            "developer",
+            "appendix"
+          ]
+        }
+      }
+    },
+    {
+      "name": "developer",
+      "compile": {
+        "scopeRoot": "glossary",
+        "sectionsHeading": "Contents",
+        "crossGuideLinks": {
+          "ignoreGuides": [
+            "features",
+            "client",
+            "modding",
+            "appendix"
+          ]
+        }
+      }
+    },
+    {
+      "name": "appendix",
+      "compile": {
+        "scopeRoot": "glossary",
+        "sectionsHeading": "Contents",
+        "crossGuideLinks": {
+          "ignoreGuides": [
+            "features",
+            "client",
+            "modding",
+            "developer"
+          ]
+        }
+      }
+    }
+  ],
+  "scan": {
+    "ignore": [
+      ".claude/**",
+      ".github/**",
+      "3rdParty/**",
+      "site/**",
+      "build/**",
+      "android-project/**",
+      "Packaging/**",
+      "Translations/**",
+      "tools/**",
+      "test/**",
+      "docs/_build/**",
+      "docs/manual/**",
+      "docs/*.md"
+    ],
+    "strict": true
+  },
+  "refs": {
+    "registryFile": "_build/refs.json",
+    "slugAlgorithm": "github"
+  },
+  "standaloneGuides": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    "CODE_OF_CONDUCT.md",
+    "LICENSE.md",
+    "README.md",
+    "Source/controls/README.md",
+    "assets/txtdata/**/*.md",
+    "assets/txtdata/Readme.md"
+  ]
+}

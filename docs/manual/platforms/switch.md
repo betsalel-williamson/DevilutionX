@@ -1,5 +1,7 @@
 # DevilutionX (Diablo 1) for Nintendo Switch
 
+> **Ready to archive after review.** This page has moved to [nintendo-switch.md](../../client/platforms/nintendo-switch.md) in the [Merlon Docs](https://merlon-docs.github.io/merlon/) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
+
 ## Installation
 
 1. Download and unzip [devilutionx-switch.zip](https://github.com/diasurgical/devilutionX/releases/latest/download/devilutionx-switch.zip).

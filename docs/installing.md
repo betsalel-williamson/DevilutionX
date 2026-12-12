@@ -1,5 +1,7 @@
 # Installing
 
+> **Ready to archive after review.** This page has moved to [index.md](client/install/index.md) in the [Merlon Docs](https://merlon-docs.github.io/merlon/) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
+
 First, you will need access to the game's MPQ files.
 
 - Locate `DIABDAT.MPQ` on your CD, or in the [GoG](https://www.gog.com/game/diablo) installation (or [extract it from the GoG installer](https://github.com/diasurgical/devilutionX/wiki/Extracting-MPQs-from-the-GoG-installer)).

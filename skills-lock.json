@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "merlon-docs": {
+      "commit": "41393b629eaa2911bada68aca18c22bed5c0fa0e",
+      "computedHash": "60e80887f2a6e75ce5cc319e548ed900711c449b47a7eca449344d77728d845b",
+      "skillPath": "skills/merlon-docs/SKILL.md",
+      "source": "Merlon-Docs/merlon",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

@@ -89,3 +89,9 @@ end_of_line = lf
 
 [ASSETS_VERSION]
 end_of_line = lf
+
+# The docs site and the vendor-managed Merlon Docs skill are web tooling: LF and two spaces.
+[{site/**,.claude/skills/**,skills-lock.json,docs/**.json,docs/**.csv,docs/.vale.ini}]
+indent_style = space
+indent_size = 2
+end_of_line = lf

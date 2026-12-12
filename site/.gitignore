@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.astro/
+.generated/
+# Copied from docs/ by scripts/sync.mjs; only the home and credits pages live here.
+src/content/docs/*
+!src/content/docs/index.mdx
+!src/content/docs/credits.md

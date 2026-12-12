@@ -1,5 +1,7 @@
 # DevilutionX (Diablo 1) for Nintendo Wii
 
+> **Ready to archive after review.** This page has moved to [nintendo-wii.md](../../client/platforms/nintendo-wii.md) in the [Merlon Docs](https://merlon-docs.github.io/merlon/) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
+
 ## Installation
 
 Look for the latest release on the

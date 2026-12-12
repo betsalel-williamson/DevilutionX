@@ -1,0 +1,22 @@
+---
+// The work log figures on the home page, from the record files under site/data/ and docs/appendix/.
+import { readFileSync, existsSync } from 'node:fs';
+
+// Astro builds from site/, and the bundled component no longer sits in src/, so resolve from the working directory.
+const root = process.cwd().replace(/\/site\/?$/, '') + '/';
+const lines = (p: string) => (existsSync(root + p) ? readFileSync(root + p, 'utf8').trim().split('\n').slice(1).filter(Boolean) : []);
+const units = lines('site/data/migration-units.csv');
+const errata = lines('docs/appendix/errata.csv');
+const usagePath = root + 'site/data/session/usage.json';
+const usage = existsSync(usagePath) ? JSON.parse(readFileSync(usagePath, 'utf8')) : null;
+const n = (x: number) => x.toLocaleString('en-US');
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<div class="dx-stats">
+  <div class="dx-stat"><div class="value">{n(units.length)}</div><div class="label">units of the old docs reviewed and moved</div></div>
+  <div class="dx-stat"><div class="value">{n(errata.length)}</div><div class="label">mistakes in the old docs, each with its check</div></div>
+  {usage?.usageReported && <div class="dx-stat"><div class="value">{n(Math.round((usage.inputTokens + usage.outputTokens + usage.cacheReadTokens + usage.cacheWriteTokens) / 1e6))}M</div><div class="label">model tokens the agent session used, most of them cache reads</div></div>}
+  {usage?.costUsd && <div class="dx-stat"><div class="value">${usage.costUsd.toFixed(2)}</div><div class="label">reported cost of the agent session</div></div>}
+</div>
+<p>The <a href={`${base}/work-log/`}>work log</a> keeps the record: the <a href={`${base}/work-log/errata/`}>errata</a>, the <a href={`${base}/work-log/code-findings/`}>problems found in the code</a>, and the figures above.</p>

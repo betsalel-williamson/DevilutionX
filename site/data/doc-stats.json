@@ -1,0 +1,654 @@
+{
+  "before_commit": "080011e4c8ae82d07c943fa92561e26d920cae28",
+  "tokenizers": {
+    "o200k": "OpenAI o200k_base (tiktoken)",
+    "llama3": "Meta Llama 3",
+    "gemma3": "Google Gemma 3",
+    "claude": "Anthropic Claude (legacy open tokenizer, Xenova/claude-tokenizer)"
+  },
+  "groups": [
+    {
+      "name": "Features",
+      "from": "README.md",
+      "before": {
+        "files": 1,
+        "words": 530,
+        "tokens": {
+          "o200k": 2257,
+          "llama3": 2262,
+          "gemma3": 2651,
+          "claude": 2725
+        }
+      },
+      "now": {
+        "files": 12,
+        "words": 2684,
+        "tokens": {
+          "o200k": 4003,
+          "llama3": 4028,
+          "gemma3": 4216,
+          "claude": 4385
+        }
+      }
+    },
+    {
+      "name": "Player guide",
+      "from": "installing.md, manual/platforms/, privacy.md",
+      "before": {
+        "files": 13,
+        "words": 4664,
+        "tokens": {
+          "o200k": 9378,
+          "llama3": 9349,
+          "gemma3": 10562,
+          "claude": 10708
+        }
+      },
+      "now": {
+        "files": 55,
+        "words": 12552,
+        "tokens": {
+          "o200k": 20955,
+          "llama3": 20928,
+          "gemma3": 22689,
+          "claude": 23032
+        }
+      }
+    },
+    {
+      "name": "Contributor guide",
+      "from": "building.md, debug.md, BACKGROUND.md and the other contributor notes",
+      "before": {
+        "files": 8,
+        "words": 4465,
+        "tokens": {
+          "o200k": 9651,
+          "llama3": 9602,
+          "gemma3": 10637,
+          "claude": 10909
+        }
+      },
+      "now": {
+        "files": 56,
+        "words": 15047,
+        "tokens": {
+          "o200k": 28677,
+          "llama3": 28658,
+          "gemma3": 31167,
+          "claude": 31846
+        }
+      }
+    },
+    {
+      "name": "Modder guide",
+      "from": "none",
+      "before": {
+        "files": 0,
+        "words": 0,
+        "tokens": {
+          "o200k": 0,
+          "llama3": 0,
+          "gemma3": 0,
+          "claude": 0
+        }
+      },
+      "now": {
+        "files": 21,
+        "words": 7306,
+        "tokens": {
+          "o200k": 11621,
+          "llama3": 11585,
+          "gemma3": 12554,
+          "claude": 12747
+        }
+      }
+    },
+    {
+      "name": "Glossary",
+      "from": "none",
+      "before": {
+        "files": 0,
+        "words": 0,
+        "tokens": {
+          "o200k": 0,
+          "llama3": 0,
+          "gemma3": 0,
+          "claude": 0
+        }
+      },
+      "now": {
+        "files": 15,
+        "words": 1009,
+        "tokens": {
+          "o200k": 1786,
+          "llama3": 1796,
+          "gemma3": 1912,
+          "claude": 1964
+        }
+      }
+    },
+    {
+      "name": "Work log",
+      "from": "none",
+      "before": {
+        "files": 0,
+        "words": 0,
+        "tokens": {
+          "o200k": 0,
+          "llama3": 0,
+          "gemma3": 0,
+          "claude": 0
+        }
+      },
+      "now": {
+        "files": 5,
+        "words": 3089,
+        "tokens": {
+          "o200k": 6521,
+          "llama3": 6489,
+          "gemma3": 7954,
+          "claude": 6937
+        }
+      }
+    }
+  ],
+  "total": {
+    "before": {
+      "files": 22,
+      "words": 9659,
+      "tokens": {
+        "o200k": 21286,
+        "llama3": 21213,
+        "gemma3": 23850,
+        "claude": 24342
+      }
+    },
+    "now": {
+      "files": 164,
+      "words": 41687,
+      "tokens": {
+        "o200k": 73563,
+        "llama3": 73484,
+        "gemma3": 80492,
+        "claude": 80911
+      }
+    }
+  },
+  "generated": {
+    "files": 23,
+    "words": 9670,
+    "tokens": {
+      "o200k": 14709,
+      "llama3": 14679,
+      "gemma3": 15712,
+      "claude": 15961
+    }
+  },
+  "shards": {
+    "count": 164,
+    "median_tokens": 333,
+    "max_tokens": 2936,
+    "old_median_tokens": 506,
+    "old_max_tokens": 6531
+  },
+  "questions": [
+    {
+      "question": "How do I build on Linux?",
+      "before": {
+        "file": "docs/building.md",
+        "words": 2895,
+        "tokens": {
+          "o200k": 6531,
+          "llama3": 6504,
+          "gemma3": 7172,
+          "claude": 7407
+        }
+      },
+      "now": {
+        "file": "docs/developer/building/linux.md",
+        "words": 160,
+        "tokens": {
+          "o200k": 387,
+          "llama3": 383,
+          "gemma3": 443,
+          "claude": 459
+        }
+      }
+    },
+    {
+      "question": "How do I install the game on a Nintendo Switch?",
+      "before": {
+        "file": "docs/installing.md",
+        "words": 1454,
+        "tokens": {
+          "o200k": 3362,
+          "llama3": 3341,
+          "gemma3": 3909,
+          "claude": 3893
+        }
+      },
+      "now": {
+        "file": "docs/client/install/nintendo-switch.md",
+        "words": 74,
+        "tokens": {
+          "o200k": 166,
+          "llama3": 165,
+          "gemma3": 185,
+          "claude": 198
+        }
+      }
+    },
+    {
+      "question": "What does each audio setting do?",
+      "before": null,
+      "now": {
+        "file": "docs/client/settings/audio.md",
+        "words": 410,
+        "tokens": {
+          "o200k": 626,
+          "llama3": 626,
+          "gemma3": 688,
+          "claude": 677
+        }
+      }
+    },
+    {
+      "question": "Which Lua functions can a mod call on the player?",
+      "before": null,
+      "now": {
+        "file": "docs/modding/lua-api/player.md",
+        "words": 371,
+        "tokens": {
+          "o200k": 551,
+          "llama3": 550,
+          "gemma3": 603,
+          "claude": 603
+        }
+      }
+    },
+    {
+      "question": "How do I run the tests?",
+      "before": null,
+      "now": {
+        "file": "docs/developer/testing.md",
+        "words": 384,
+        "tokens": {
+          "o200k": 794,
+          "llama3": 794,
+          "gemma3": 874,
+          "claude": 908
+        }
+      }
+    }
+  ],
+  "reference": {
+    "settings": 82,
+    "key_actions": 64,
+    "pad_actions": 68,
+    "lua_members": 232,
+    "lua_undocumented": 8
+  },
+  "errata": {
+    "rows": 5,
+    "by_category": {
+      "original-error": 5
+    }
+  },
+  "distribution": {
+    "o200k": {
+      "before": {
+        "min": 50,
+        "p25": 332,
+        "median": 506,
+        "p75": 607,
+        "p90": 2165,
+        "max": 6531,
+        "sum": 21286
+      },
+      "now": {
+        "min": 51,
+        "p25": 159,
+        "median": 334,
+        "p75": 628,
+        "p90": 938,
+        "max": 2936,
+        "sum": 73563
+      }
+    },
+    "llama3": {
+      "before": {
+        "min": 52,
+        "p25": 328,
+        "median": 505,
+        "p75": 604,
+        "p90": 2169,
+        "max": 6504,
+        "sum": 21213
+      },
+      "now": {
+        "min": 49,
+        "p25": 158,
+        "median": 334,
+        "p75": 623,
+        "p90": 938,
+        "max": 2925,
+        "sum": 73484
+      }
+    },
+    "gemma3": {
+      "before": {
+        "min": 53,
+        "p25": 357,
+        "median": 578,
+        "p75": 688,
+        "p90": 2533,
+        "max": 7172,
+        "sum": 23850
+      },
+      "now": {
+        "min": 55,
+        "p25": 176,
+        "median": 368,
+        "p75": 688,
+        "p90": 1043,
+        "max": 3662,
+        "sum": 80492
+      }
+    },
+    "claude": {
+      "before": {
+        "min": 58,
+        "p25": 377,
+        "median": 599,
+        "p75": 687,
+        "p90": 2595,
+        "max": 7407,
+        "sum": 24342
+      },
+      "now": {
+        "min": 58,
+        "p25": 180,
+        "median": 368,
+        "p75": 681,
+        "p90": 1046,
+        "max": 2993,
+        "sum": 80911
+      }
+    }
+  },
+  "compiled": [
+    {
+      "file": "docs/_build/appendix.md",
+      "words": 3155,
+      "tokens": {
+        "o200k": 6696,
+        "llama3": 6663,
+        "gemma3": 8134,
+        "claude": 7146
+      }
+    },
+    {
+      "file": "docs/_build/client.md",
+      "words": 13672,
+      "tokens": {
+        "o200k": 23577,
+        "llama3": 23553,
+        "gemma3": 25642,
+        "claude": 26105
+      }
+    },
+    {
+      "file": "docs/_build/developer.md",
+      "words": 16482,
+      "tokens": {
+        "o200k": 31949,
+        "llama3": 31938,
+        "gemma3": 34695,
+        "claude": 35573
+      }
+    },
+    {
+      "file": "docs/_build/features.md",
+      "words": 3359,
+      "tokens": {
+        "o200k": 5389,
+        "llama3": 5419,
+        "gemma3": 5689,
+        "claude": 5921
+      }
+    },
+    {
+      "file": "docs/_build/guides.md",
+      "words": 44591,
+      "tokens": {
+        "o200k": 81067,
+        "llama3": 80983,
+        "gemma3": 88657,
+        "claude": 89531
+      }
+    },
+    {
+      "file": "docs/_build/modding.md",
+      "words": 7975,
+      "tokens": {
+        "o200k": 13272,
+        "llama3": 13226,
+        "gemma3": 14317,
+        "claude": 14606
+      }
+    }
+  ],
+  "writes": [
+    {
+      "commit": "b8fafc9bc7b1933943a8dcb6290fb51b3f5978db",
+      "subject": "Write the features, player and contributor guides and the glossary as Merlon Docs shards",
+      "files": 144,
+      "touched": {
+        "o200k": 55321,
+        "llama3": 55235,
+        "gemma3": 59916,
+        "claude": 61529
+      },
+      "added": {
+        "o200k": 55321,
+        "llama3": 55235,
+        "gemma3": 59915,
+        "claude": 61529
+      }
+    },
+    {
+      "commit": "9e99f10c5778639f0230f70c07646d473597fefa",
+      "subject": "Mark the old docs as ready to archive after review",
+      "files": 21,
+      "touched": {
+        "o200k": 21072,
+        "llama3": 21017,
+        "gemma3": 23351,
+        "claude": 23867
+      },
+      "added": {
+        "o200k": 2043,
+        "llama3": 2066,
+        "gemma3": 2152,
+        "claude": 2248
+      }
+    },
+    {
+      "commit": "573935d195e0d2e96587c00ab813b9e3fccd273b",
+      "subject": "Start the work log: errata, code findings, doc stats and session figures",
+      "files": 4,
+      "touched": {
+        "o200k": 2842,
+        "llama3": 2824,
+        "gemma3": 3431,
+        "claude": 3133
+      },
+      "added": {
+        "o200k": 2842,
+        "llama3": 2824,
+        "gemma3": 3430,
+        "claude": 3132
+      }
+    },
+    {
+      "commit": "fbdc1d2e93fac91a31a6ab2a152c3d43868faa03",
+      "subject": "Record the errata and units reviewed in #1, and refresh the doc stats",
+      "files": 2,
+      "touched": {
+        "o200k": 1545,
+        "llama3": 1540,
+        "gemma3": 1847,
+        "claude": 1663
+      },
+      "added": {
+        "o200k": 829,
+        "llama3": 826,
+        "gemma3": 989,
+        "claude": 887
+      }
+    },
+    {
+      "commit": "e7223b94d01ab26971d52765dbc0d5a9994d7f81",
+      "subject": "Publish the docs site from the working branch as well as master",
+      "files": 2,
+      "touched": {
+        "o200k": 1778,
+        "llama3": 1773,
+        "gemma3": 1922,
+        "claude": 1992
+      },
+      "added": {
+        "o200k": 212,
+        "llama3": 208,
+        "gemma3": 215,
+        "claude": 217
+      }
+    },
+    {
+      "commit": "39e6146688221fd3f10159c2c9486979a1d44aa2",
+      "subject": "Split the modder guide from the player guide, with a persona for each",
+      "files": 34,
+      "touched": {
+        "o200k": 17388,
+        "llama3": 17338,
+        "gemma3": 19102,
+        "claude": 19117
+      },
+      "added": {
+        "o200k": 2696,
+        "llama3": 2699,
+        "gemma3": 3039,
+        "claude": 2906
+      }
+    },
+    {
+      "commit": "0bd9a842b2fe551a77cfcc13168d13f69683a8b1",
+      "subject": "Explain how the game works, for newcomers, contributors and players",
+      "files": 19,
+      "touched": {
+        "o200k": 11097,
+        "llama3": 11121,
+        "gemma3": 12151,
+        "claude": 11878
+      },
+      "added": {
+        "o200k": 9346,
+        "llama3": 9373,
+        "gemma3": 10119,
+        "claude": 9864
+      }
+    },
+    {
+      "commit": "5bb22c4f1c0846761b54b8f0749b12970ead10e0",
+      "subject": "Give technical readers the docs' read and write costs in detail",
+      "files": 3,
+      "touched": {
+        "o200k": 4179,
+        "llama3": 4163,
+        "gemma3": 5112,
+        "claude": 4336
+      },
+      "added": {
+        "o200k": 2815,
+        "llama3": 2803,
+        "gemma3": 3521,
+        "claude": 2854
+      }
+    },
+    {
+      "commit": "3a2a6a26a6dd9d93452e3551a53f7cedf72285f8",
+      "subject": "Draw the code's layers and flows as Mermaid diagrams",
+      "files": 17,
+      "touched": {
+        "o200k": 14813,
+        "llama3": 14857,
+        "gemma3": 16513,
+        "claude": 15730
+      },
+      "added": {
+        "o200k": 2626,
+        "llama3": 2629,
+        "gemma3": 3017,
+        "claude": 2659
+      }
+    },
+    {
+      "commit": "0ce528c6fc4935c9a4b6020dee9b94f053ad7e9a",
+      "subject": "Link code names and paths in the docs to the code, with hover cards",
+      "files": 3,
+      "touched": {
+        "o200k": 4823,
+        "llama3": 4809,
+        "gemma3": 5813,
+        "claude": 5033
+      },
+      "added": {
+        "o200k": 809,
+        "llama3": 806,
+        "gemma3": 1027,
+        "claude": 802
+      }
+    }
+  ],
+  "edit": {
+    "o200k": {
+      "before": 506,
+      "now": 334
+    },
+    "llama3": {
+      "before": 505,
+      "now": 334
+    },
+    "gemma3": {
+      "before": 578,
+      "now": 368
+    },
+    "claude": {
+      "before": 599,
+      "now": 368
+    }
+  },
+  "method": {
+    "tiktoken": "0.14.0",
+    "tokenizers": "0.23.3",
+    "files": {
+      "llama3": "e134af98b985517b4f068e3755ae90d4e9cd2d45d328325dc503f1c6b2d06cc7",
+      "gemma3": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+      "claude": "c241737df24b4e7f7c9af4fdcee29a0ca903dcb288a8b753bc346a3092911767"
+    }
+  },
+  "session": {
+    "fetchedAt": "2026-12-12T23:04:45Z",
+    "sessionCreatedAt": "2026-12-12T21:40:25Z",
+    "usageReported": true,
+    "inputTokens": 5825,
+    "outputTokens": 299751,
+    "cacheReadTokens": 126287483,
+    "cacheWriteTokens": 911705,
+    "costUsd": 38.57,
+    "inputAll": 127205013,
+    "cacheReadShare": 0.9928,
+    "shards": 164,
+    "wordsNow": 41687
+  }
+}

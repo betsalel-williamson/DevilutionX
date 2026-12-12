@@ -1,3 +1,5 @@
+> **Ready to archive after review.** This page has moved to [debugging.md](developer/debugging.md) in the [Merlon Docs](https://merlon-docs.github.io/merlon/) tree, which is the source of truth and the [docs site](https://betsalel-williamson.github.io/DevilutionX/)'s source. This copy stays until review, because other files still link to it.
+
 ## Introduction
 
 If you compile the game in debug, you have multiple debug features available.

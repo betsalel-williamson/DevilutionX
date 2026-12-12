@@ -9,7 +9,7 @@ on:
   #     - '*.md'
   #     - 'docs/**'
   # pull_request:
-  #   types: [opened, synchronize]
+  #   types: [opened, synchronize, reopened, ready_for_review]
   #   paths-ignore:
   #     - '*.md'
   #     - 'docs/**'
@@ -26,6 +26,8 @@ concurrency:
 
 jobs:
   ps4:
+    # Draft pull requests skip the builds; marking the PR ready runs them.
+    if: github.event_name != 'pull_request' || !github.event.pull_request.draft
     runs-on: ubuntu-24.04
     steps:
     - name: Checkout

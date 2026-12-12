@@ -1,0 +1,386 @@
+/*
+ * A dark, gothic theme: soot black, blood red and tarnished gold. Fonts are all under the
+ * SIL Open Font License: Cinzel (headings), EB Garamond (text) and IBM Plex Mono (code).
+ * No game art or logos are used anywhere on the site.
+ */
+
+:root {
+  --dx-blood: #9e1418;
+  --dx-blood-bright: #c8242a;
+  --dx-gold: #d4a548;
+  --dx-gold-dim: #8f6e2c;
+  --dx-ember: #e2672b;
+
+  --sl-font: 'EB Garamond', 'EB Garamond Fallback', Garamond, 'Times New Roman', serif;
+  --sl-font-mono: 'IBM Plex Mono', 'IBM Plex Mono Fallback', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --dx-font-display: 'Cinzel', 'Cinzel Fallback', 'Trajan Pro', Georgia, serif;
+  /* EB Garamond has a small x-height, so the text runs larger and heavier than Starlight's default. */
+  --sl-text-base: 1.25rem;
+  --sl-text-body: 1.25rem;
+  --sl-text-xs: 0.95rem;
+  --sl-text-sm: 1.0625rem;
+  --sl-line-height: 1.65;
+  --dx-text-weight: 500;
+}
+
+/* Starlight leaves the body at the browser's 16px, so set the text size here. */
+body {
+  font-size: var(--sl-text-body);
+}
+body,
+.sl-markdown-content {
+  font-weight: var(--dx-text-weight);
+}
+.sl-markdown-content :is(strong, b, th) {
+  font-weight: 700;
+}
+/* The sidebar and table of contents read at the body weight too. */
+nav.sidebar a,
+starlight-toc a,
+mobile-starlight-toc a {
+  font-weight: var(--dx-text-weight);
+}
+code,
+pre,
+kbd {
+  font-weight: 500;
+}
+
+/*
+ * Fallback faces sized to the web fonts' metrics (from @capsizecss/metrics: average character
+ * width, ascent and descent), so a line takes the same space before and after the web font
+ * arrives and the page doesn't reflow when it swaps in.
+ */
+@font-face {
+  font-family: 'EB Garamond Fallback';
+  src: local('Times New Roman'), local('Times'), local('Liberation Serif'), local('Tinos');
+  size-adjust: 94.77%;
+  ascent-override: 106.26%;
+  descent-override: 31.44%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Cinzel Fallback';
+  src: local('Times New Roman'), local('Times'), local('Liberation Serif'), local('Tinos');
+  size-adjust: 136.86%;
+  ascent-override: 71.31%;
+  descent-override: 27.18%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'IBM Plex Mono Fallback';
+  src: local('Courier New'), local('Courier'), local('Liberation Mono'), local('Cousine');
+  size-adjust: 99.98%;
+  ascent-override: 102.52%;
+  descent-override: 27.5%;
+  line-gap-override: 0%;
+}
+
+/* Dark: the default. */
+:root,
+::backdrop {
+  --sl-color-accent-low: #3a0c0d;
+  --sl-color-accent: var(--dx-blood-bright);
+  --sl-color-accent-high: var(--dx-gold);
+  --sl-color-white: #f4ead2;
+  --sl-color-gray-1: #e6d8b8;
+  --sl-color-gray-2: #dccca8;
+  --sl-color-gray-3: #8f7f66;
+  --sl-color-gray-4: #574a3b;
+  --sl-color-gray-5: #2e241c;
+  --sl-color-gray-6: #1b1511;
+  --sl-color-black: #0d0a08;
+  --sl-color-bg-nav: #120d0b;
+  --sl-color-bg-sidebar: #110c0a;
+  --sl-color-hairline-light: #3a2c22;
+  --sl-color-hairline: #2a1f18;
+}
+
+/* Light: aged parchment and iron-gall ink. */
+:root[data-theme='light'],
+[data-theme='light'] ::backdrop {
+  --sl-color-accent-low: #f0d6c6;
+  --sl-color-accent: var(--dx-blood);
+  --sl-color-accent-high: #6e0e11;
+  --sl-color-white: #1d140f;
+  --sl-color-gray-1: #2f2219;
+  --sl-color-gray-2: #4b3a2c;
+  --sl-color-gray-3: #765f48;
+  --sl-color-gray-4: #b4a07f;
+  --sl-color-gray-5: #d9caa9;
+  --sl-color-gray-6: #ece1c6;
+  --sl-color-gray-7: #f4ecd8;
+  --sl-color-black: #f8f2e3;
+  --sl-color-bg-nav: #efe5cc;
+  --sl-color-bg-sidebar: #f1e8d1;
+  --sl-color-hairline-light: #d2c19d;
+  --sl-color-hairline: #c4b28c;
+}
+
+/* Headings and the site title in Cinzel, with a faint ember glow in the dark. */
+.site-title,
+.sl-markdown-content :is(h1, h2, h3, h4),
+h1#_top,
+.hero h1,
+.dx-section-title {
+  font-family: var(--dx-font-display);
+  letter-spacing: 0.02em;
+  font-weight: 700;
+}
+:root:not([data-theme='light']) :is(h1#_top, .hero h1) {
+  color: var(--dx-gold);
+  text-shadow: 0 0 18px rgb(200 36 42 / 0.35);
+}
+.site-title {
+  color: var(--dx-gold);
+  font-size: 1.15rem;
+  text-transform: uppercase;
+}
+:root[data-theme='light'] .site-title {
+  color: var(--dx-blood);
+}
+.sl-markdown-content h2 {
+  border-bottom: 1px solid var(--sl-color-hairline-light);
+  padding-bottom: 0.2em;
+}
+:root:not([data-theme='light']) .sl-markdown-content h2 {
+  color: var(--sl-color-gray-1);
+}
+
+/* A carved stone texture for the page, made only with gradients. */
+:root:not([data-theme='light']) body {
+  background:
+    radial-gradient(ellipse at top, rgb(158 20 24 / 0.10), transparent 60%),
+    radial-gradient(ellipse at bottom, rgb(212 165 72 / 0.05), transparent 55%),
+    var(--sl-color-black);
+  background-attachment: fixed;
+}
+
+/* Links: gold in the dark, deep red on parchment, underlined like a manuscript. */
+.sl-markdown-content a:not(:where(.not-content *)) {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+.sl-markdown-content a:not(:where(.not-content *)):hover {
+  color: var(--dx-ember);
+}
+
+/* Code blocks and tables. */
+.sl-markdown-content code {
+  font-size: 0.85em;
+}
+.sl-markdown-content table {
+  font-size: 1.0625rem;
+}
+.sl-markdown-content th {
+  font-family: var(--dx-font-display);
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  background: var(--sl-color-gray-6);
+}
+.sl-markdown-content blockquote {
+  border-inline-start-color: var(--dx-blood-bright);
+}
+
+/* Buttons on the home page. */
+.sl-link-button.primary {
+  background: linear-gradient(180deg, var(--dx-blood-bright), var(--dx-blood));
+  border-color: #5a0b0d;
+  color: #fbeed2;
+  font-family: var(--dx-font-display);
+}
+.sl-link-button.secondary {
+  border-color: var(--dx-gold-dim);
+  color: var(--sl-color-accent-high);
+  font-family: var(--dx-font-display);
+}
+
+/* An ornamental rule between home page sections. */
+.dx-rule {
+  border: 0;
+  height: 1px;
+  margin: 3rem auto 2rem;
+  max-width: 40rem;
+  background: linear-gradient(90deg, transparent, var(--dx-gold-dim), var(--dx-blood-bright), var(--dx-gold-dim), transparent);
+  overflow: visible;
+  position: relative;
+}
+.dx-rule::after {
+  content: '\2720';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -55%);
+  padding: 0 0.6rem;
+  background: var(--sl-color-black);
+  color: var(--dx-blood-bright);
+  font-size: 1.1rem;
+}
+
+/* Figures on the home page. */
+.dx-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.dx-stat {
+  border: 1px solid var(--sl-color-hairline-light);
+  border-top: 3px solid var(--dx-blood-bright);
+  background: var(--sl-color-gray-6);
+  padding: 0.9rem 1rem;
+  border-radius: 0.25rem;
+}
+.dx-stat .value {
+  font-family: var(--dx-font-display);
+  font-size: 1.7rem;
+  color: var(--sl-color-accent-high);
+  line-height: 1.1;
+}
+.dx-stat .label {
+  font-size: 1.0625rem;
+  color: var(--sl-color-gray-2);
+}
+.dx-bars {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0.5rem 0 1rem;
+}
+.dx-bar {
+  display: grid;
+  grid-template-columns: 7rem 1fr 6rem;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.0625rem;
+}
+.dx-bar .track {
+  height: 0.8rem;
+  background: var(--sl-color-gray-5);
+  border-radius: 0.2rem;
+  overflow: hidden;
+}
+.dx-bar .fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--dx-blood), var(--dx-blood-bright));
+}
+.dx-bar .fill.after {
+  background: linear-gradient(90deg, var(--dx-gold-dim), var(--dx-gold));
+}
+.dx-bar .num {
+  text-align: end;
+  font-family: var(--sl-font-mono);
+  font-size: 0.95rem;
+}
+.dx-notice {
+  font-size: 1.0625rem;
+  color: var(--sl-color-gray-2);
+  border-top: 1px solid var(--sl-color-hairline-light);
+  padding-top: 1rem;
+  margin-top: 2rem;
+}
+
+/* Starlight spaces out siblings in page content; the grids and bars set their own gaps. */
+.dx-stats > *,
+.dx-bars > * {
+  margin-top: 0 !important;
+}
+
+/* Wide reference tables: keep keys on one line and the text compact. */
+.sl-markdown-content table {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.sl-markdown-content :is(td, th) {
+  padding: 0.45rem 0.6rem;
+}
+.sl-markdown-content td:first-child code {
+  white-space: nowrap;
+}
+.sl-markdown-content th {
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+/* Nested sidebar groups read as one list, not as a run of headings. */
+.sidebar-content ul ul .group-label .large {
+  font-size: var(--sl-text-sm);
+  font-weight: 600;
+}
+
+/* The table of contents in the body size, so it reads as easily as the page. */
+starlight-toc a,
+mobile-starlight-toc a {
+  font-size: var(--sl-text-sm);
+}
+
+/* Mermaid diagrams: centred, never wider than the page, and scrollable if a label can't shrink. */
+.dx-diagram {
+  margin: 1.5rem 0;
+  overflow-x: auto;
+  text-align: center;
+}
+.dx-diagram pre.mermaid {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin: 0 auto;
+  font-family: var(--sl-font);
+  color: transparent; /* hide the source until it is drawn */
+}
+.dx-diagram svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Code names and paths that link to the code (scripts/code-links.mjs): a dotted gold underline. */
+.sl-markdown-content a.dx-sym {
+  text-decoration: underline dotted var(--dx-gold-dim);
+  text-underline-offset: 0.2em;
+  /* One tap shows the card on a touch screen; don't wait for a double-tap zoom. */
+  touch-action: manipulation;
+}
+.sl-markdown-content a.dx-sym code {
+  color: var(--sl-color-accent-high);
+}
+
+/* The hover card (src/components/code-hints.js). */
+.dx-hint {
+  position: fixed;
+  z-index: 100;
+  max-width: min(34rem, calc(100vw - 16px));
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.65rem 0.8rem;
+  background: var(--sl-color-gray-6);
+  color: var(--sl-color-gray-2);
+  border: 1px solid var(--dx-gold-dim);
+  border-top: 2px solid var(--dx-blood-bright);
+  border-radius: 0.25rem;
+  box-shadow: var(--sl-shadow-md);
+  font-size: var(--sl-text-sm);
+  line-height: 1.45;
+}
+.dx-hint[hidden] {
+  display: none;
+}
+.dx-hint-kind {
+  font-family: var(--dx-font-display);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dx-gold);
+}
+.dx-hint code {
+  font-family: var(--sl-font-mono);
+  font-size: 0.92em;
+  color: var(--sl-color-white);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: none;
+  padding: 0;
+}
+.dx-hint-where {
+  font-size: 0.9em;
+  color: var(--sl-color-accent-high);
+}
